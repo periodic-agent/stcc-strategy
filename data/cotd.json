@@ -1,0 +1,1553 @@
+{
+ "tz": "America/Toronto",
+ "days": [
+  {
+   "date": "2026-12-10",
+   "id": "delta-vega"
+  },
+  {
+   "date": "2026-12-11",
+   "id": "captain-dorg"
+  },
+  {
+   "date": "2026-12-12",
+   "id": "conspiracy"
+  },
+  {
+   "date": "2026-12-13",
+   "id": "freeman-dvana-tendi"
+  },
+  {
+   "date": "2026-12-14",
+   "id": "burnham-uss-discovery-a"
+  },
+  {
+   "date": "2026-12-15",
+   "id": "burnham-inert-dilithium"
+  },
+  {
+   "date": "2026-12-16",
+   "id": "rebner-big-helmet"
+  },
+  {
+   "date": "2026-12-17",
+   "id": "tellarites"
+  },
+  {
+   "date": "2026-12-18",
+   "id": "hoshi-sato"
+  },
+  {
+   "date": "2026-12-19",
+   "id": "archer-reach-any-star"
+  },
+  {
+   "date": "2026-12-20",
+   "id": "trade-embargo"
+  },
+  {
+   "date": "2026-12-21",
+   "id": "koloth-iks-groth"
+  },
+  {
+   "date": "2026-12-22",
+   "id": "freeman-set-a-course"
+  },
+  {
+   "date": "2026-12-23",
+   "id": "talok"
+  },
+  {
+   "date": "2026-12-24",
+   "id": "orion"
+  },
+  {
+   "date": "2026-12-25",
+   "id": "koloth-klingon-disruptors"
+  },
+  {
+   "date": "2026-12-26",
+   "id": "barry-waddle"
+  },
+  {
+   "date": "2026-12-27",
+   "id": "pike-uss-enterprise"
+  },
+  {
+   "date": "2026-12-28",
+   "id": "riker-first-officer"
+  },
+  {
+   "date": "2026-12-29",
+   "id": "delphic-expanse-sphere"
+  },
+  {
+   "date": "2026-12-30",
+   "id": "soval-paan-mokar"
+  },
+  {
+   "date": "2026-12-31",
+   "id": "shran-recruit"
+  },
+  {
+   "date": "2027-01-01",
+   "id": "khan-ceti-eel"
+  },
+  {
+   "date": "2027-01-02",
+   "id": "travis-mayweather"
+  },
+  {
+   "date": "2027-01-03",
+   "id": "pike-talosians"
+  },
+  {
+   "date": "2027-01-04",
+   "id": "chancellor-gowron"
+  },
+  {
+   "date": "2027-01-05",
+   "id": "khan-i-spit-my-last-breath-at-thee"
+  },
+  {
+   "date": "2027-01-06",
+   "id": "azati-prime"
+  },
+  {
+   "date": "2027-01-07",
+   "id": "horta"
+  },
+  {
+   "date": "2027-01-08",
+   "id": "riker-recruit"
+  },
+  {
+   "date": "2027-01-09",
+   "id": "khan-joachim"
+  },
+  {
+   "date": "2027-01-10",
+   "id": "freeman-carol-freeman"
+  },
+  {
+   "date": "2027-01-11",
+   "id": "rebner-rebelution"
+  },
+  {
+   "date": "2027-01-12",
+   "id": "riker-william-boimler-lt-jg"
+  },
+  {
+   "date": "2027-01-13",
+   "id": "koloth-rura-penthe"
+  },
+  {
+   "date": "2027-01-14",
+   "id": "sisko-uss-defiant"
+  },
+  {
+   "date": "2027-01-15",
+   "id": "phlox"
+  },
+  {
+   "date": "2027-01-16",
+   "id": "freeman-uss-carlsbad"
+  },
+  {
+   "date": "2027-01-17",
+   "id": "pike-strange-new-worlds"
+  },
+  {
+   "date": "2027-01-18",
+   "id": "khan-marla-mcgivers"
+  },
+  {
+   "date": "2027-01-19",
+   "id": "archer-porthos"
+  },
+  {
+   "date": "2027-01-20",
+   "id": "sisko-garak"
+  },
+  {
+   "date": "2027-01-21",
+   "id": "orion-syndicate"
+  },
+  {
+   "date": "2027-01-22",
+   "id": "ancient-relay-station"
+  },
+  {
+   "date": "2027-01-23",
+   "id": "kirk-montgomery-scotty-scott"
+  },
+  {
+   "date": "2027-01-24",
+   "id": "sela-conquer"
+  },
+  {
+   "date": "2027-01-25",
+   "id": "tribbles"
+  },
+  {
+   "date": "2027-01-26",
+   "id": "karemma"
+  },
+  {
+   "date": "2027-01-27",
+   "id": "koloth-iks-devisor"
+  },
+  {
+   "date": "2027-01-28",
+   "id": "pike-political-crisis"
+  },
+  {
+   "date": "2027-01-29",
+   "id": "khan-wrathful-khan"
+  },
+  {
+   "date": "2027-01-30",
+   "id": "freeman-tana"
+  },
+  {
+   "date": "2027-01-31",
+   "id": "kirk-set-a-course"
+  },
+  {
+   "date": "2027-02-01",
+   "id": "argus-array"
+  },
+  {
+   "date": "2027-02-02",
+   "id": "ensign-boimler"
+  },
+  {
+   "date": "2027-02-03",
+   "id": "amargosa-observatory"
+  },
+  {
+   "date": "2027-02-04",
+   "id": "sisko-jadzia-dax"
+  },
+  {
+   "date": "2027-02-05",
+   "id": "koloth-energy-drain"
+  },
+  {
+   "date": "2027-02-06",
+   "id": "soval-advisory"
+  },
+  {
+   "date": "2027-02-07",
+   "id": "kirk-uss-enterprise-refit"
+  },
+  {
+   "date": "2027-02-08",
+   "id": "kemocite"
+  },
+  {
+   "date": "2027-02-09",
+   "id": "kirk-leonard-mccoy"
+  },
+  {
+   "date": "2027-02-10",
+   "id": "sela-imperial-pride"
+  },
+  {
+   "date": "2027-02-11",
+   "id": "freeman-a-fleet-of-30-california-class-ships"
+  },
+  {
+   "date": "2027-02-12",
+   "id": "sarina-douglas"
+  },
+  {
+   "date": "2027-02-13",
+   "id": "pike-kherkovians"
+  },
+  {
+   "date": "2027-02-14",
+   "id": "sukal"
+  },
+  {
+   "date": "2027-02-15",
+   "id": "species-10-c"
+  },
+  {
+   "date": "2027-02-16",
+   "id": "moopsy"
+  },
+  {
+   "date": "2027-02-17",
+   "id": "archer-automated-repair-station"
+  },
+  {
+   "date": "2027-02-18",
+   "id": "khan-salvage"
+  },
+  {
+   "date": "2027-02-19",
+   "id": "freeman-jack-ransom"
+  },
+  {
+   "date": "2027-02-20",
+   "id": "dilithium-shockwave"
+  },
+  {
+   "date": "2027-02-21",
+   "id": "freeman-uss-cerritos"
+  },
+  {
+   "date": "2027-02-22",
+   "id": "shran-weytahn"
+  },
+  {
+   "date": "2027-02-23",
+   "id": "pike-joseph-mbenga"
+  },
+  {
+   "date": "2027-02-24",
+   "id": "kirk-levitation-boots"
+  },
+  {
+   "date": "2027-02-25",
+   "id": "picard-deanna-troi"
+  },
+  {
+   "date": "2027-02-26",
+   "id": "rebner-samaritan-snare"
+  },
+  {
+   "date": "2027-02-27",
+   "id": "degra"
+  },
+  {
+   "date": "2027-02-28",
+   "id": "soval-recruit"
+  },
+  {
+   "date": "2027-03-01",
+   "id": "rebner-karzill-vi"
+  },
+  {
+   "date": "2027-03-02",
+   "id": "ambassador-kamarag"
+  },
+  {
+   "date": "2027-03-03",
+   "id": "koloth-prototype-cloak"
+  },
+  {
+   "date": "2027-03-04",
+   "id": "organians"
+  },
+  {
+   "date": "2027-03-05",
+   "id": "sona-battlecruiser"
+  },
+  {
+   "date": "2027-03-06",
+   "id": "kirk-nyota-uhura"
+  },
+  {
+   "date": "2027-03-07",
+   "id": "picard-strange-new-worlds"
+  },
+  {
+   "date": "2027-03-08",
+   "id": "pike-marie-batel"
+  },
+  {
+   "date": "2027-03-09",
+   "id": "corvan-ii"
+  },
+  {
+   "date": "2027-03-10",
+   "id": "burnham-admiral-vance"
+  },
+  {
+   "date": "2027-03-11",
+   "id": "georgiou-recruit"
+  },
+  {
+   "date": "2027-03-12",
+   "id": "riker-uss-zheng-he"
+  },
+  {
+   "date": "2027-03-13",
+   "id": "vadics-splinter-group"
+  },
+  {
+   "date": "2027-03-14",
+   "id": "biobed"
+  },
+  {
+   "date": "2027-03-15",
+   "id": "rebner-ambassador-grubdin"
+  },
+  {
+   "date": "2027-03-16",
+   "id": "soval-infinite-diversity-in-infinite-combinations"
+  },
+  {
+   "date": "2027-03-17",
+   "id": "sisko-starbase-375"
+  },
+  {
+   "date": "2027-03-18",
+   "id": "ancient-gene-fragments"
+  },
+  {
+   "date": "2027-03-19",
+   "id": "georgiou-captain-georgiou"
+  },
+  {
+   "date": "2027-03-20",
+   "id": "uss-cabot"
+  },
+  {
+   "date": "2027-03-21",
+   "id": "koloth-korax"
+  },
+  {
+   "date": "2027-03-22",
+   "id": "shran-trade-embargo"
+  },
+  {
+   "date": "2027-03-23",
+   "id": "sisko-self-replicating-mines"
+  },
+  {
+   "date": "2027-03-24",
+   "id": "soval-sub-commander-tpol"
+  },
+  {
+   "date": "2027-03-25",
+   "id": "picard-utilize"
+  },
+  {
+   "date": "2027-03-26",
+   "id": "reed-alert"
+  },
+  {
+   "date": "2027-03-27",
+   "id": "picard-type-7-shuttlecraft"
+  },
+  {
+   "date": "2027-03-28",
+   "id": "riker-nepenthe"
+  },
+  {
+   "date": "2027-03-29",
+   "id": "pike-hemmer"
+  },
+  {
+   "date": "2027-03-30",
+   "id": "emerald-chain"
+  },
+  {
+   "date": "2027-03-31",
+   "id": "riker-solving-science-mysteries"
+  },
+  {
+   "date": "2027-04-01",
+   "id": "khan-devastated-ceti-alpha-v"
+  },
+  {
+   "date": "2027-04-02",
+   "id": "sela-forced-singularity"
+  },
+  {
+   "date": "2027-04-03",
+   "id": "koloth-krell"
+  },
+  {
+   "date": "2027-04-04",
+   "id": "sela-sela"
+  },
+  {
+   "date": "2027-04-05",
+   "id": "koloth-kang-the-dahar-master"
+  },
+  {
+   "date": "2027-04-06",
+   "id": "archer-analyze"
+  },
+  {
+   "date": "2027-04-07",
+   "id": "laas"
+  },
+  {
+   "date": "2027-04-08",
+   "id": "kazon-raider"
+  },
+  {
+   "date": "2027-04-09",
+   "id": "denaxi-depot"
+  },
+  {
+   "date": "2027-04-10",
+   "id": "soval-minister-kuvak"
+  },
+  {
+   "date": "2027-04-11",
+   "id": "kirk-recruit"
+  },
+  {
+   "date": "2027-04-12",
+   "id": "freeman-t88-diagnostic-tool"
+  },
+  {
+   "date": "2027-04-13",
+   "id": "rebner-the-pakled-emperor"
+  },
+  {
+   "date": "2027-04-14",
+   "id": "xindi-reptillian-battleship"
+  },
+  {
+   "date": "2027-04-15",
+   "id": "georgiou-lt-saru"
+  },
+  {
+   "date": "2027-04-16",
+   "id": "soval-kirshara"
+  },
+  {
+   "date": "2027-04-17",
+   "id": "archer-first-contact"
+  },
+  {
+   "date": "2027-04-18",
+   "id": "shran-andoria"
+  },
+  {
+   "date": "2027-04-19",
+   "id": "georgiou-danby-connor"
+  },
+  {
+   "date": "2027-04-20",
+   "id": "gomtuu"
+  },
+  {
+   "date": "2027-04-21",
+   "id": "freeman-douglas-station"
+  },
+  {
+   "date": "2027-04-22",
+   "id": "khan-to-the-last-i-will-grapple-with-thee"
+  },
+  {
+   "date": "2027-04-23",
+   "id": "archer-agent-daniels"
+  },
+  {
+   "date": "2027-04-24",
+   "id": "khan-ss-botany-bay"
+  },
+  {
+   "date": "2027-04-25",
+   "id": "burnham-saru"
+  },
+  {
+   "date": "2027-04-26",
+   "id": "sela-remans"
+  },
+  {
+   "date": "2027-04-27",
+   "id": "picard-first-contact"
+  },
+  {
+   "date": "2027-04-28",
+   "id": "picard-phasing-cloak"
+  },
+  {
+   "date": "2027-04-29",
+   "id": "koloth-utilize"
+  },
+  {
+   "date": "2027-04-30",
+   "id": "soval-energy-drain"
+  },
+  {
+   "date": "2027-05-01",
+   "id": "archer-tpol"
+  },
+  {
+   "date": "2027-05-02",
+   "id": "dkyr-cruiser"
+  },
+  {
+   "date": "2027-05-03",
+   "id": "burnham-jett-reno"
+  },
+  {
+   "date": "2027-05-04",
+   "id": "riker-analyze"
+  },
+  {
+   "date": "2027-05-05",
+   "id": "georgiou-kamran-gant"
+  },
+  {
+   "date": "2027-05-06",
+   "id": "picard-starbase-74"
+  },
+  {
+   "date": "2027-05-07",
+   "id": "betazed-intelligence"
+  },
+  {
+   "date": "2027-05-08",
+   "id": "mekleth"
+  },
+  {
+   "date": "2027-05-09",
+   "id": "burnham-doctor-kovich"
+  },
+  {
+   "date": "2027-05-10",
+   "id": "picard-jean-luc-picard"
+  },
+  {
+   "date": "2027-05-11",
+   "id": "sela-irw-goraxus"
+  },
+  {
+   "date": "2027-05-12",
+   "id": "rebner-salvage"
+  },
+  {
+   "date": "2027-05-13",
+   "id": "riker-starbase-25"
+  },
+  {
+   "date": "2027-05-14",
+   "id": "iconian-gateway"
+  },
+  {
+   "date": "2027-05-15",
+   "id": "ambassador-spock"
+  },
+  {
+   "date": "2027-05-16",
+   "id": "picard-tamarians"
+  },
+  {
+   "date": "2027-05-17",
+   "id": "peanut-hamper"
+  },
+  {
+   "date": "2027-05-18",
+   "id": "kirk-hms-bounty"
+  },
+  {
+   "date": "2027-05-19",
+   "id": "rebner-red-alarm"
+  },
+  {
+   "date": "2027-05-20",
+   "id": "burnham-trance-worm"
+  },
+  {
+   "date": "2027-05-21",
+   "id": "burnham-inspire"
+  },
+  {
+   "date": "2027-05-22",
+   "id": "xahea"
+  },
+  {
+   "date": "2027-05-23",
+   "id": "khan-wajahut"
+  },
+  {
+   "date": "2027-05-24",
+   "id": "sela-infiltrate"
+  },
+  {
+   "date": "2027-05-25",
+   "id": "kirk-hikaru-sulu"
+  },
+  {
+   "date": "2027-05-26",
+   "id": "uss-pasteur"
+  },
+  {
+   "date": "2027-05-27",
+   "id": "riker-chief-engineer"
+  },
+  {
+   "date": "2027-05-28",
+   "id": "georgiou-vulcan-science-academy"
+  },
+  {
+   "date": "2027-05-29",
+   "id": "red-squadron"
+  },
+  {
+   "date": "2027-05-30",
+   "id": "sela-tomalak"
+  },
+  {
+   "date": "2027-05-31",
+   "id": "soval-vulcan-hello"
+  },
+  {
+   "date": "2027-06-01",
+   "id": "riker-holodeck"
+  },
+  {
+   "date": "2027-06-02",
+   "id": "krulmuth-b"
+  },
+  {
+   "date": "2027-06-03",
+   "id": "sha-ka-ree"
+  },
+  {
+   "date": "2027-06-04",
+   "id": "georgiou-thruster-pack"
+  },
+  {
+   "date": "2027-06-05",
+   "id": "pike-lt-scott"
+  },
+  {
+   "date": "2027-06-06",
+   "id": "rebner-jackabogs-clumpship"
+  },
+  {
+   "date": "2027-06-07",
+   "id": "freeman-beckett-mariner"
+  },
+  {
+   "date": "2027-06-08",
+   "id": "kirk-utilize"
+  },
+  {
+   "date": "2027-06-09",
+   "id": "picard-geordi-la-forge"
+  },
+  {
+   "date": "2027-06-10",
+   "id": "uss-enterprise-b"
+  },
+  {
+   "date": "2027-06-11",
+   "id": "computer-virus"
+  },
+  {
+   "date": "2027-06-12",
+   "id": "freeman-second-contact"
+  },
+  {
+   "date": "2027-06-13",
+   "id": "solum"
+  },
+  {
+   "date": "2027-06-14",
+   "id": "sisko-miles-obrien"
+  },
+  {
+   "date": "2027-06-15",
+   "id": "shran-united-earth"
+  },
+  {
+   "date": "2027-06-16",
+   "id": "maah"
+  },
+  {
+   "date": "2027-06-17",
+   "id": "kirk-subspace-phenomenon"
+  },
+  {
+   "date": "2027-06-18",
+   "id": "riker-utilize"
+  },
+  {
+   "date": "2027-06-19",
+   "id": "regula-i"
+  },
+  {
+   "date": "2027-06-20",
+   "id": "joret-dal"
+  },
+  {
+   "date": "2027-06-21",
+   "id": "medical-diagnostic-hat"
+  },
+  {
+   "date": "2027-06-22",
+   "id": "freeman-kayshon"
+  },
+  {
+   "date": "2027-06-23",
+   "id": "kirk-uss-enterprise-a"
+  },
+  {
+   "date": "2027-06-24",
+   "id": "sela-confiscate"
+  },
+  {
+   "date": "2027-06-25",
+   "id": "chef-riker"
+  },
+  {
+   "date": "2027-06-26",
+   "id": "khan-ceti-alpha-vi"
+  },
+  {
+   "date": "2027-06-27",
+   "id": "archer-admiral-forrest"
+  },
+  {
+   "date": "2027-06-28",
+   "id": "rebner-varuvian-bomb"
+  },
+  {
+   "date": "2027-06-29",
+   "id": "koloth-iks-klothos"
+  },
+  {
+   "date": "2027-06-30",
+   "id": "freeman-apergosians"
+  },
+  {
+   "date": "2027-07-01",
+   "id": "kirk-james-t-kirk"
+  },
+  {
+   "date": "2027-07-02",
+   "id": "koloth-confiscate"
+  },
+  {
+   "date": "2027-07-03",
+   "id": "rom"
+  },
+  {
+   "date": "2027-07-04",
+   "id": "kirk-strange-new-worlds"
+  },
+  {
+   "date": "2027-07-05",
+   "id": "koloth-hostile-contact"
+  },
+  {
+   "date": "2027-07-06",
+   "id": "uss-enterprise-c"
+  },
+  {
+   "date": "2027-07-07",
+   "id": "president-rillak"
+  },
+  {
+   "date": "2027-07-08",
+   "id": "burnham-nivar"
+  },
+  {
+   "date": "2027-07-09",
+   "id": "archer-earth"
+  },
+  {
+   "date": "2027-07-10",
+   "id": "sela-sub-commander-trul"
+  },
+  {
+   "date": "2027-07-11",
+   "id": "picard-recruit"
+  },
+  {
+   "date": "2027-07-12",
+   "id": "pike-james-kirk"
+  },
+  {
+   "date": "2027-07-13",
+   "id": "freecloud"
+  },
+  {
+   "date": "2027-07-14",
+   "id": "frank-hollander"
+  },
+  {
+   "date": "2027-07-15",
+   "id": "sisko-strange-new-worlds"
+  },
+  {
+   "date": "2027-07-16",
+   "id": "boltzmann-brain"
+  },
+  {
+   "date": "2027-07-17",
+   "id": "khan-from-hells-heart-i-stab-at-thee"
+  },
+  {
+   "date": "2027-07-18",
+   "id": "pike-christine-chapel"
+  },
+  {
+   "date": "2027-07-19",
+   "id": "uss-reliant"
+  },
+  {
+   "date": "2027-07-20",
+   "id": "ensign-mariner"
+  },
+  {
+   "date": "2027-07-21",
+   "id": "tahal-meeroj"
+  },
+  {
+   "date": "2027-07-22",
+   "id": "shran-andorian-ale"
+  },
+  {
+   "date": "2027-07-23",
+   "id": "burnham-strange-new-worlds"
+  },
+  {
+   "date": "2027-07-24",
+   "id": "pike-una-number-one-chin-riley"
+  },
+  {
+   "date": "2027-07-25",
+   "id": "borg-probe"
+  },
+  {
+   "date": "2027-07-26",
+   "id": "tholians"
+  },
+  {
+   "date": "2027-07-27",
+   "id": "lwaxana-troi"
+  },
+  {
+   "date": "2027-07-28",
+   "id": "soval-vulcan"
+  },
+  {
+   "date": "2027-07-29",
+   "id": "soval-soval"
+  },
+  {
+   "date": "2027-07-30",
+   "id": "koloth-recruit"
+  },
+  {
+   "date": "2027-07-31",
+   "id": "orb-of-time"
+  },
+  {
+   "date": "2027-08-01",
+   "id": "moriarty"
+  },
+  {
+   "date": "2027-08-02",
+   "id": "kirk-starfleet-headquarters"
+  },
+  {
+   "date": "2027-08-03",
+   "id": "zefram-cochrane"
+  },
+  {
+   "date": "2027-08-04",
+   "id": "kirk-needs-of-the-many"
+  },
+  {
+   "date": "2027-08-05",
+   "id": "admiral-pressman"
+  },
+  {
+   "date": "2027-08-06",
+   "id": "georgiou-class-c-shuttlecraft"
+  },
+  {
+   "date": "2027-08-07",
+   "id": "freeman-red-alert"
+  },
+  {
+   "date": "2027-08-08",
+   "id": "rebner-even-bigger-helmet"
+  },
+  {
+   "date": "2027-08-09",
+   "id": "sela-tpel"
+  },
+  {
+   "date": "2027-08-10",
+   "id": "letheans"
+  },
+  {
+   "date": "2027-08-11",
+   "id": "khan-khan-noonien-singh"
+  },
+  {
+   "date": "2027-08-12",
+   "id": "pike-lt-spock"
+  },
+  {
+   "date": "2027-08-13",
+   "id": "freeman-strange-new-worlds"
+  },
+  {
+   "date": "2027-08-14",
+   "id": "picard-farpoint-station"
+  },
+  {
+   "date": "2027-08-15",
+   "id": "rebner-pakled-decree"
+  },
+  {
+   "date": "2027-08-16",
+   "id": "archer-shuttlepod-1"
+  },
+  {
+   "date": "2027-08-17",
+   "id": "guardian-of-forever"
+  },
+  {
+   "date": "2027-08-18",
+   "id": "soval-muroc"
+  },
+  {
+   "date": "2027-08-19",
+   "id": "tachyon-detection-grid"
+  },
+  {
+   "date": "2027-08-20",
+   "id": "sisko-political-crisis"
+  },
+  {
+   "date": "2027-08-21",
+   "id": "burnham-hugh-culber"
+  },
+  {
+   "date": "2027-08-22",
+   "id": "sisko-utilize"
+  },
+  {
+   "date": "2027-08-23",
+   "id": "sela-general-movar"
+  },
+  {
+   "date": "2027-08-24",
+   "id": "burnham-earth"
+  },
+  {
+   "date": "2027-08-25",
+   "id": "sisko-people-of-bajor"
+  },
+  {
+   "date": "2027-08-26",
+   "id": "riker-uss-titan"
+  },
+  {
+   "date": "2027-08-27",
+   "id": "archer-major-hayes-maco"
+  },
+  {
+   "date": "2027-08-28",
+   "id": "georgiou-uss-shenzhou"
+  },
+  {
+   "date": "2027-08-29",
+   "id": "kirk-analyze"
+  },
+  {
+   "date": "2027-08-30",
+   "id": "shran-plasma-rifles"
+  },
+  {
+   "date": "2027-08-31",
+   "id": "soval-united-earth"
+  },
+  {
+   "date": "2027-09-01",
+   "id": "lieutenant-dax"
+  },
+  {
+   "date": "2027-09-02",
+   "id": "deep-space-k-7"
+  },
+  {
+   "date": "2027-09-03",
+   "id": "political-crisis"
+  },
+  {
+   "date": "2027-09-04",
+   "id": "georgiou-first-contact"
+  },
+  {
+   "date": "2027-09-05",
+   "id": "malcolm-reed"
+  },
+  {
+   "date": "2027-09-06",
+   "id": "shran-ushaan-tor"
+  },
+  {
+   "date": "2027-09-07",
+   "id": "b-4"
+  },
+  {
+   "date": "2027-09-08",
+   "id": "kelvas-docks"
+  },
+  {
+   "date": "2027-09-09",
+   "id": "soval-timur"
+  },
+  {
+   "date": "2027-09-10",
+   "id": "jagos-epigenetic-implant"
+  },
+  {
+   "date": "2027-09-11",
+   "id": "petra-aberdeen"
+  },
+  {
+   "date": "2027-09-12",
+   "id": "sisko-recruit"
+  },
+  {
+   "date": "2027-09-13",
+   "id": "sela-donatra"
+  },
+  {
+   "date": "2027-09-14",
+   "id": "edosians"
+  },
+  {
+   "date": "2027-09-15",
+   "id": "derna"
+  },
+  {
+   "date": "2027-09-16",
+   "id": "soval-utilize"
+  },
+  {
+   "date": "2027-09-17",
+   "id": "freeman-bradward-boimler"
+  },
+  {
+   "date": "2027-09-18",
+   "id": "pike-time-crystal"
+  },
+  {
+   "date": "2027-09-19",
+   "id": "koloth-conquer"
+  },
+  {
+   "date": "2027-09-20",
+   "id": "holographic-drone-ship"
+  },
+  {
+   "date": "2027-09-21",
+   "id": "landru"
+  },
+  {
+   "date": "2027-09-22",
+   "id": "riker-gluonic-distortion"
+  },
+  {
+   "date": "2027-09-23",
+   "id": "starbase-80"
+  },
+  {
+   "date": "2027-09-24",
+   "id": "admiral-necheyev"
+  },
+  {
+   "date": "2027-09-25",
+   "id": "picard-analyze"
+  },
+  {
+   "date": "2027-09-26",
+   "id": "rebner-rumdar"
+  },
+  {
+   "date": "2027-09-27",
+   "id": "bird-of-prey"
+  },
+  {
+   "date": "2027-09-28",
+   "id": "archer-trip-tucker-iii"
+  },
+  {
+   "date": "2027-09-29",
+   "id": "georgiou-hostile-contact"
+  },
+  {
+   "date": "2027-09-30",
+   "id": "archer-jonathan-archer"
+  },
+  {
+   "date": "2027-10-01",
+   "id": "memory-alpha"
+  },
+  {
+   "date": "2027-10-02",
+   "id": "sehlat"
+  },
+  {
+   "date": "2027-10-03",
+   "id": "verex-iii"
+  },
+  {
+   "date": "2027-10-04",
+   "id": "vorcha-attack-cruiser"
+  },
+  {
+   "date": "2027-10-05",
+   "id": "shran-tarah"
+  },
+  {
+   "date": "2027-10-06",
+   "id": "riker-proximity-blast"
+  },
+  {
+   "date": "2027-10-07",
+   "id": "koloth-curzon-dax"
+  },
+  {
+   "date": "2027-10-08",
+   "id": "salt-vampires"
+  },
+  {
+   "date": "2027-10-09",
+   "id": "stone-of-gol"
+  },
+  {
+   "date": "2027-10-10",
+   "id": "shran-utilize"
+  },
+  {
+   "date": "2027-10-11",
+   "id": "energy-drain"
+  },
+  {
+   "date": "2027-10-12",
+   "id": "burnham-keyla-detmer"
+  },
+  {
+   "date": "2027-10-13",
+   "id": "cloaking-device"
+  },
+  {
+   "date": "2027-10-14",
+   "id": "sela-proconsul-neral"
+  },
+  {
+   "date": "2027-10-15",
+   "id": "dkora-marauder"
+  },
+  {
+   "date": "2027-10-16",
+   "id": "picard-daystrom-institute"
+  },
+  {
+   "date": "2027-10-17",
+   "id": "arinsen"
+  },
+  {
+   "date": "2027-10-18",
+   "id": "riker-strange-new-worlds"
+  },
+  {
+   "date": "2027-10-19",
+   "id": "freeman-shax"
+  },
+  {
+   "date": "2027-10-20",
+   "id": "khan-genesis-device"
+  },
+  {
+   "date": "2027-10-21",
+   "id": "georgiou-ambassador-sarek"
+  },
+  {
+   "date": "2027-10-22",
+   "id": "rebner-harpy"
+  },
+  {
+   "date": "2027-10-23",
+   "id": "archer-faith-of-the-heart"
+  },
+  {
+   "date": "2027-10-24",
+   "id": "thelev"
+  },
+  {
+   "date": "2027-10-25",
+   "id": "sisko-the-wormhole"
+  },
+  {
+   "date": "2027-10-26",
+   "id": "archer-strength-of-the-soul"
+  },
+  {
+   "date": "2027-10-27",
+   "id": "pike-rigel-vii"
+  },
+  {
+   "date": "2027-10-28",
+   "id": "kirk-sarek"
+  },
+  {
+   "date": "2027-10-29",
+   "id": "sela-irw-valdore"
+  },
+  {
+   "date": "2027-10-30",
+   "id": "universal-translator"
+  },
+  {
+   "date": "2027-10-31",
+   "id": "subspace-phenomenon"
+  },
+  {
+   "date": "2027-11-01",
+   "id": "illyrians"
+  },
+  {
+   "date": "2027-11-02",
+   "id": "koloth-kor-the-dahar-master"
+  },
+  {
+   "date": "2027-11-03",
+   "id": "shran-you-owe-me-one"
+  },
+  {
+   "date": "2027-11-04",
+   "id": "jennifer-shreyan"
+  },
+  {
+   "date": "2027-11-05",
+   "id": "tellar-prime"
+  },
+  {
+   "date": "2027-11-06",
+   "id": "freeman-type-6a-shuttlecraft"
+  },
+  {
+   "date": "2027-11-07",
+   "id": "mirok"
+  },
+  {
+   "date": "2027-11-08",
+   "id": "hostile-contact"
+  },
+  {
+   "date": "2027-11-09",
+   "id": "unstable-wormhole"
+  },
+  {
+   "date": "2027-11-10",
+   "id": "sela-utilize"
+  },
+  {
+   "date": "2027-11-11",
+   "id": "burnham-adira-tal"
+  },
+  {
+   "date": "2027-11-12",
+   "id": "omega-particle"
+  },
+  {
+   "date": "2027-11-13",
+   "id": "rebner-rebner"
+  },
+  {
+   "date": "2027-11-14",
+   "id": "type-iii-disruptor-pistols"
+  },
+  {
+   "date": "2027-11-15",
+   "id": "kranch"
+  },
+  {
+   "date": "2027-11-16",
+   "id": "koloth-good-day-to-die"
+  },
+  {
+   "date": "2027-11-17",
+   "id": "freeman-dooplers"
+  },
+  {
+   "date": "2027-11-18",
+   "id": "burnham-books-ship"
+  },
+  {
+   "date": "2027-11-19",
+   "id": "riker-deanna-troi-riker"
+  },
+  {
+   "date": "2027-11-20",
+   "id": "cold-station-12"
+  },
+  {
+   "date": "2027-11-21",
+   "id": "sisko-julian-bashir"
+  },
+  {
+   "date": "2027-11-22",
+   "id": "picard-make-it-so"
+  },
+  {
+   "date": "2027-11-23",
+   "id": "sela-energy-drain"
+  },
+  {
+   "date": "2027-11-24",
+   "id": "xindi-aquatic-cruiser"
+  },
+  {
+   "date": "2027-11-25",
+   "id": "derika-tendi"
+  },
+  {
+   "date": "2027-11-26",
+   "id": "kirk-vulcan"
+  },
+  {
+   "date": "2027-11-27",
+   "id": "sisko-set-a-course"
+  },
+  {
+   "date": "2027-11-28",
+   "id": "harry-mudd"
+  },
+  {
+   "date": "2027-11-29",
+   "id": "holosuite"
+  },
+  {
+   "date": "2027-11-30",
+   "id": "soval-tpau"
+  },
+  {
+   "date": "2027-12-01",
+   "id": "rebner-pakled-planet"
+  },
+  {
+   "date": "2027-12-02",
+   "id": "denobulans"
+  },
+  {
+   "date": "2027-12-03",
+   "id": "sisko-orb-of-the-emissary"
+  },
+  {
+   "date": "2027-12-04",
+   "id": "borg-spatial-trajector"
+  },
+  {
+   "date": "2027-12-05",
+   "id": "soval-vulcan-high-command"
+  },
+  {
+   "date": "2027-12-06",
+   "id": "kirk-captain-spock"
+  },
+  {
+   "date": "2027-12-07",
+   "id": "pike-improbable-unstoppable-sensational"
+  },
+  {
+   "date": "2027-12-08",
+   "id": "khan-cpt-terrell"
+  },
+  {
+   "date": "2027-12-09",
+   "id": "reinforce"
+  },
+  {
+   "date": "2027-12-10",
+   "id": "sela-scimitar"
+  },
+  {
+   "date": "2027-12-11",
+   "id": "vice-admiral-pasalk"
+  },
+  {
+   "date": "2027-12-12",
+   "id": "pike-starbase-one"
+  },
+  {
+   "date": "2027-12-13",
+   "id": "forced-singularity"
+  },
+  {
+   "date": "2027-12-14",
+   "id": "babel-one"
+  },
+  {
+   "date": "2027-12-15",
+   "id": "voth-research-vessel"
+  },
+  {
+   "date": "2027-12-16",
+   "id": "kirk-what-have-i-done"
+  },
+  {
+   "date": "2027-12-17",
+   "id": "freeman-tlyn"
+  },
+  {
+   "date": "2027-12-18",
+   "id": "riker-red-alert"
+  },
+  {
+   "date": "2027-12-19",
+   "id": "picard-worf"
+  },
+  {
+   "date": "2027-12-20",
+   "id": "shran-thylek-shran"
+  },
+  {
+   "date": "2027-12-21",
+   "id": "vaal-trask"
+  },
+  {
+   "date": "2027-12-22",
+   "id": "koloth-boreth"
+  },
+  {
+   "date": "2027-12-23",
+   "id": "picard-uss-enterprise-d"
+  },
+  {
+   "date": "2027-12-24",
+   "id": "ash-tyler"
+  },
+  {
+   "date": "2027-12-25",
+   "id": "khan-infiltrate"
+  },
+  {
+   "date": "2027-12-26",
+   "id": "gift-box"
+  },
+  {
+   "date": "2027-12-27",
+   "id": "archer-founding-the-federation"
+  },
+  {
+   "date": "2027-12-28",
+   "id": "khan-two-dimensional-thinking"
+  },
+  {
+   "date": "2027-12-29",
+   "id": "khan-hijacked-uss-reliant"
+  },
+  {
+   "date": "2027-12-30",
+   "id": "bynars"
+  },
+  {
+   "date": "2027-12-31",
+   "id": "georgiou-kaminar"
+  }
+ ]
+}
