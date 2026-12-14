@@ -173,9 +173,12 @@ body.bot-mode #skillsBody,body.bot-mode #stripBody,body.bot-mode #statusBody{opa
 .deck-pill.second{border-color:rgba(200,168,75,0.4);color:#c8a84b;}
 .deck-pill.second:hover{background:rgba(200,168,75,0.15);border-color:#e8c96a;color:#f0d878;}
 .deck-pill.second.active{background:#c8a84b;border-color:#c8a84b;color:#000;font-weight:600;}
-.deck-pill.commons{border-color:#7a8aaa;color:#9aa8bc;margin-right:0.35rem;}
+.deck-pill.commons{border-color:#7a8aaa;color:#9aa8bc;}
 .deck-pill.commons:hover{border-color:#a8b4c8;color:#c8d2e0;}
 .deck-pill.commons.active{background:#7a8aaa;border-color:#7a8aaa;color:#0a0e1a;font-weight:600;}
+.deck-pill.rewards{border-color:#7a8aaa;border-style:dashed;color:#9aa8bc;margin-right:0.35rem;}
+.deck-pill.rewards:hover{border-color:#a8b4c8;color:#c8d2e0;}
+.deck-pill.rewards.active{background:#7a8aaa;border-color:#7a8aaa;border-style:solid;color:#0a0e1a;font-weight:600;}
 
 .suit-pill{font-family:'Exo 2',sans-serif;font-size:0.72rem;padding:0.22rem 0.65rem;border-radius:3px;border:1px solid;cursor:pointer;transition:background 0.15s;user-select:none;}
 .suit-pill[data-suit="Person"]{border-color:var(--person);color:var(--person);}
@@ -776,6 +779,7 @@ footer a{color:var(--muted);text-decoration:underline;}
     <div class="qh-row"><code>deck:sisko suit:ship</code><span>ships in Sisko's deck</span></div>
     <div class="qh-row"><code>deck:common</code><span>commons of every visible box</span></div>
     <div class="qh-row"><code>deck:common-cc</code> · <code>deck:common-tbg</code><span>one box's commons; also common-2nd</span></div>
+    <div class="qh-row"><code>deck:rewards</code><span>the Reward pile; never part of the Market</span></div>
     <div class="qh-row"><code>skill:military</code> · <code>focus:influence</code><span>icon search; also skill:any, skill:variable, focus:best</span></div>
     <div class="qh-row"><code>box:all</code> · <code>box:tbg</code><span>the three main boxes, or one; empty bar = empty page; box:none shows nothing</span></div>
     <div class="qh-row"><code>box:promo</code><span>the promo packs, filed under the commons; on their own or alongside the boxes</span></div>
@@ -904,7 +908,7 @@ footer a{color:var(--muted);text-decoration:underline;}
   <p>If this tool has been helpful to you, you can <a class="tip-hi" href="https://buymeacoffee.com/periodic_agent" target="_blank" rel="noopener">tip here</a>.</p>
 </div>
 
-<footer><p>Star Trek: Captain's Chair is designed by D&aacute;vid Turczi and Nigel Buckle (To Boldly Go: with Adam Turczi) and published by WizKids. Card images &copy; WizKids. Star Trek and related marks are trademarks of CBS Studios Inc. This website is unofficial fan content.</p><p>Card data entered by Periodic_agent, Assmatt, Esquire_Sandwich, Lynette T, Dreadreaper. Card scans from Periodic_agent, Seth Bryant, pepper0nc1n1. The card database (this site's data files) is shared under <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.en" target="_blank" rel="noopener">CC BY-NC 4.0</a>: credit it as "Card data from the ST:CC Card Scanner at https://periodic-agent.github.io/stcc-strategy" and do not use it for commercial purposes. Card names, text and images remain &copy; WizKids. Errata and designer notes are provided by the designers for this site and are not part of the shared data.</p></footer>
+<footer><p>Star Trek: Captain's Chair is designed by D&aacute;vid Turczi and Nigel Buckle (To Boldly Go: with Adam Turczi) and published by WizKids. Card images &copy; WizKids. Star Trek and related marks are trademarks of CBS Studios Inc. This website is unofficial fan content.</p><p>Card data contributions by Assmatt, Esquire_Sandwich, Lynette T and Dreadreaper; card scans by Seth Bryant and pepper0nc1n1; data checking by Thunder_God. The card database (this site's data files) is shared under <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.en" target="_blank" rel="noopener">CC BY-NC 4.0</a>: credit it as "Card data from the ST:CC Card Scanner at https://periodic-agent.github.io/stcc-strategy" and do not use it for commercial purposes. Card names, text and images remain &copy; WizKids. Errata and designer notes are provided by the designers for this site and are not part of the shared data.</p></footer>
 
 <script>
 let ALL_CARDS = [];
@@ -1102,13 +1106,13 @@ function resolveSelected(){
 const SUITS_DISPLAY = ["Captain","Person","Cargo","Ship","Ally","Encounter","Incident","Location","Directive","Mission"];
 const EXCLUDED_SUITS = new Set(["Captain","Status"]);
 
-const DECK_ORDER = ["Common:core","Picard","Shran","Koloth","Sisko","Sela","Burnham","Common:tbg","Georgiou","Soval","Kirk","Archer","Rebner","Khan","Common:2nd","Pike","Riker","Freeman"];
+const DECK_ORDER = ["Common:core","Picard","Shran","Koloth","Sisko","Sela","Burnham","Common:tbg","Georgiou","Soval","Kirk","Archer","Rebner","Khan","Common:2nd","Rewards","Pike","Riker","Freeman"];
 const DECK_BOX = {
   "Common:core":"core","Common:tbg":"tbg","Common:2nd":"2nd",
   "Common:promo1":"promo1","Common:promo2":"promo2",
   "Sisko":"core","Picard":"core","Koloth":"core","Burnham":"core","Sela":"core","Shran":"core",
   "Georgiou":"tbg","Soval":"tbg","Kirk":"tbg","Archer":"tbg","Rebner":"tbg","Khan":"tbg",
-  "Pike":"2nd","Riker":"2nd","Freeman":"2nd"
+  "Pike":"2nd","Riker":"2nd","Freeman":"2nd","Rewards":"2nd"
 };
 const COMMON_TOKEN = {'common-cc':'Common:core','common-tbg':'Common:tbg',
   'common-2nd':'Common:2nd','common-promo1':'Common:promo1','common-promo2':'Common:promo2'};
@@ -1794,7 +1798,10 @@ function clearAll(){
   setQuery('');
 }
 
-function deckKey(c){ return c.deck==='Common' ? 'Common:'+c.box : c.deck; }
+function deckKey(c){
+  if(c.deck!=='Common') return c.deck;
+  return c.position_indicator==='Rewards' ? 'Rewards' : 'Common:'+c.box;
+}
 
 function cardMatches(c){
   if(comboIds) return comboIds.has(c.id) && activeBoxes.has(c.box);
@@ -2324,7 +2331,7 @@ function miPool(boxes,promos){
   const by=new Map();
   FULL_POOL.forEach(c=>{
     const b=rawBoxKey(c), suit=(c.suit||'').toLowerCase();
-    if(c.virtual||!MI_SUITS.includes(suit)||!(c.source==='Common'||c.source==='Promo')) return;
+    if(c.virtual||c.position_indicator==='Rewards'||!MI_SUITS.includes(suit)||!(c.source==='Common'||c.source==='Promo')) return;
     if(b.startsWith('promo') ? !promos : !boxes.includes(b)) return;
     const p=by.get(c.id); if(!p||MI_RANK[b]>MI_RANK[p.b]) by.set(c.id,{b,s:suit,
       t:[...(c.species_traits||[]),...(c.regular_traits||[]),...(c.other_traits||[])].map(x=>x.toLowerCase())});
@@ -2548,7 +2555,7 @@ function render(){
     total+=matched.length;
     const section=document.createElement('div'); section.className='deck-group';
     const hdr=document.createElement('div'); hdr.className='deck-group-header';
-    const hdrLabel = deck.startsWith('Common:') ? 'Common ('+({core:"Captain\'s Chair",tbg:"To Boldly Go","2nd":"Second Contact",promo1:"Promo 1",promo2:"Promo 2"}[DECK_BOX[deck]])+')' : deck;
+    const hdrLabel = deck.startsWith('Common:') ? 'Common ('+({core:"Captain\'s Chair",tbg:"To Boldly Go","2nd":"Second Contact",promo1:"Promo 1",promo2:"Promo 2"}[DECK_BOX[deck]])+')' : deck==='Rewards' ? 'Rewards (Second Contact)' : deck;
     const printed=matched.filter(c=>!c.virtual);
     const hdrCards=new Set(printed.map(c=>c.id)).size;
     hdr.innerHTML=hdrLabel+(showBots ? '' : ' <span class="deck-count">('+hdrCards+' card'+(hdrCards!==1?'s':'')+')</span>');
@@ -2642,7 +2649,22 @@ const deckContainer = document.getElementById('deckFilters');
   };
   deckContainer.appendChild(p);
 }
-DECK_ORDER.filter(d=>!d.startsWith('Common:')).forEach(d=>{
+{
+  const p=document.createElement('span');
+  p.className='deck-pill rewards'; p.textContent='Rewards'; p.dataset.deck='Rewards';
+  p.onclick=()=>{
+    const tok='deck:rewards';
+    const box=DECK_BOX['Rewards'];
+    let text=currentQuery();
+    if(!activeBoxes.has(box) && !showBots) text=withBoxAdded(text,box);
+    const toks=tokenList(text);
+    const i=toks.findIndex(t=>t.toLowerCase()===tok.toLowerCase());
+    if(i>=0) toks.splice(i,1); else toks.push(tok);
+    setQuery(toks.join(' '));
+  };
+  deckContainer.appendChild(p);
+}
+DECK_ORDER.filter(d=>!d.startsWith('Common:') && d!=='Rewards').forEach(d=>{
   const p=document.createElement('span');
   const box=DECK_BOX[d];
   const cls = box==='tbg'?'tbg':box==='2nd'?'second':'core';
