@@ -123,7 +123,7 @@
   },
   {
    "date": "2027-01-09",
-   "id": "khan-ceti-alpha-vi"
+   "id": "cloaking-device"
   },
   {
    "date": "2027-01-10",
@@ -135,7 +135,7 @@
   },
   {
    "date": "2027-01-12",
-   "id": "sela-proconsul-neral"
+   "id": "degra"
   },
   {
    "date": "2027-01-13",
@@ -147,7 +147,7 @@
   },
   {
    "date": "2027-01-15",
-   "id": "sela-romulus"
+   "id": "sisko-starbase-375"
   },
   {
    "date": "2027-01-16",
@@ -167,11 +167,11 @@
   },
   {
    "date": "2027-01-20",
-   "id": "cloaking-device"
+   "id": "khan-ceti-alpha-vi"
   },
   {
    "date": "2027-01-21",
-   "id": "kirk-hms-bounty"
+   "id": "admiral-jarok"
   },
   {
    "date": "2027-01-22",
@@ -219,7 +219,7 @@
   },
   {
    "date": "2027-02-02",
-   "id": "degra"
+   "id": "sela-proconsul-neral"
   },
   {
    "date": "2027-02-03",
@@ -227,7 +227,7 @@
   },
   {
    "date": "2027-02-04",
-   "id": "rebner-karzill-vi"
+   "id": "riker-starbase-25"
   },
   {
    "date": "2027-02-05",
@@ -243,7 +243,7 @@
   },
   {
    "date": "2027-02-08",
-   "id": "burnham-books-ship"
+   "id": "shran-you-owe-me-one"
   },
   {
    "date": "2027-02-09",
@@ -255,11 +255,11 @@
   },
   {
    "date": "2027-02-11",
-   "id": "riker-starbase-25"
+   "id": "rebner-karzill-vi"
   },
   {
    "date": "2027-02-12",
-   "id": "admiral-jarok"
+   "id": "kirk-hms-bounty"
   },
   {
    "date": "2027-02-13",
@@ -267,7 +267,7 @@
   },
   {
    "date": "2027-02-14",
-   "id": "sisko-starbase-375"
+   "id": "sela-romulus"
   },
   {
    "date": "2027-02-15",
@@ -275,7 +275,7 @@
   },
   {
    "date": "2027-02-16",
-   "id": "freeman-tlyn"
+   "id": "pike-hemmer"
   },
   {
    "date": "2027-02-17",
@@ -315,7 +315,7 @@
   },
   {
    "date": "2027-02-26",
-   "id": "sisko-julian-bashir"
+   "id": "peanut-hamper"
   },
   {
    "date": "2027-02-27",
@@ -323,7 +323,7 @@
   },
   {
    "date": "2027-02-28",
-   "id": "pike-hemmer"
+   "id": "freeman-tlyn"
   },
   {
    "date": "2027-03-01",
@@ -355,7 +355,7 @@
   },
   {
    "date": "2027-03-08",
-   "id": "pike-kherkovians"
+   "id": "khan-genesis-device"
   },
   {
    "date": "2027-03-09",
@@ -371,11 +371,11 @@
   },
   {
    "date": "2027-03-12",
-   "id": "rebner-red-alarm"
+   "id": "pike-talosians"
   },
   {
    "date": "2027-03-13",
-   "id": "rebner-big-enough-helmet"
+   "id": "moriarty"
   },
   {
    "date": "2027-03-14",
@@ -395,7 +395,7 @@
   },
   {
    "date": "2027-03-18",
-   "id": "georgiou-vulcan-science-academy"
+   "id": "freeman-dooplers"
   },
   {
    "date": "2027-03-19",
@@ -455,15 +455,15 @@
   },
   {
    "date": "2027-04-02",
-   "id": "khan-genesis-device"
+   "id": "pike-kherkovians"
   },
   {
    "date": "2027-04-03",
-   "id": "sela-donatra"
+   "id": "ris-talvath"
   },
   {
    "date": "2027-04-04",
-   "id": "freeman-dooplers"
+   "id": "georgiou-vulcan-science-academy"
   },
   {
    "date": "2027-04-05",
@@ -475,11 +475,11 @@
   },
   {
    "date": "2027-04-07",
-   "id": "picard-farpoint-station"
+   "id": "krulmuth-b"
   },
   {
    "date": "2027-04-08",
-   "id": "peanut-hamper"
+   "id": "sisko-julian-bashir"
   },
   {
    "date": "2027-04-09",
@@ -531,7 +531,7 @@
   },
   {
    "date": "2027-04-21",
-   "id": "krulmuth-b"
+   "id": "picard-farpoint-station"
   },
   {
    "date": "2027-04-22",
@@ -539,11 +539,11 @@
   },
   {
    "date": "2027-04-23",
-   "id": "freeman-anomaly-consolidation-day"
+   "id": "ktinga-battlecruiser"
   },
   {
    "date": "2027-04-24",
-   "id": "sisko-garak"
+   "id": "guardian-of-forever"
   },
   {
    "date": "2027-04-25",
@@ -555,7 +555,7 @@
   },
   {
    "date": "2027-04-27",
-   "id": "rebner-big-helmet"
+   "id": "kirk-vulcan"
   },
   {
    "date": "2027-04-28",
@@ -563,11 +563,11 @@
   },
   {
    "date": "2027-04-29",
-   "id": "shran-andoria"
+   "id": "dilithium-shockwave"
   },
   {
    "date": "2027-04-30",
-   "id": "sisko-kira-nerys"
+   "id": "koloth-krell"
   },
   {
    "date": "2027-05-01",
@@ -575,7 +575,7 @@
   },
   {
    "date": "2027-05-02",
-   "id": "ris-talvath"
+   "id": "sela-donatra"
   },
   {
    "date": "2027-05-03",
@@ -599,7 +599,7 @@
   },
   {
    "date": "2027-05-08",
-   "id": "pike-talosians"
+   "id": "rebner-red-alarm"
   },
   {
    "date": "2027-05-09",
@@ -623,7 +623,7 @@
   },
   {
    "date": "2027-05-14",
-   "id": "shran-you-owe-me-one"
+   "id": "burnham-books-ship"
   },
   {
    "date": "2027-05-15",
@@ -643,11 +643,11 @@
   },
   {
    "date": "2027-05-19",
-   "id": "moriarty"
+   "id": "rebner-big-enough-helmet"
   },
   {
    "date": "2027-05-20",
-   "id": "dilithium-shockwave"
+   "id": "shran-andoria"
   },
   {
    "date": "2027-05-21",
@@ -655,7 +655,7 @@
   },
   {
    "date": "2027-05-22",
-   "id": "picard-phasing-cloak"
+   "id": "reed-alert"
   },
   {
    "date": "2027-05-23",
@@ -675,23 +675,23 @@
   },
   {
    "date": "2027-05-27",
-   "id": "ktinga-battlecruiser"
+   "id": "freeman-anomaly-consolidation-day"
   },
   {
    "date": "2027-05-28",
-   "id": "guardian-of-forever"
+   "id": "sisko-garak"
   },
   {
    "date": "2027-05-29",
-   "id": "kirk-vulcan"
+   "id": "rebner-big-helmet"
   },
   {
    "date": "2027-05-30",
-   "id": "koloth-curzon-dax"
+   "id": "khan-from-hells-heart-i-stab-at-thee"
   },
   {
    "date": "2027-05-31",
-   "id": "shran-plasma-rifles"
+   "id": "soval-timur"
   },
   {
    "date": "2027-06-01",
@@ -727,11 +727,11 @@
   },
   {
    "date": "2027-06-09",
-   "id": "reed-alert"
+   "id": "picard-phasing-cloak"
   },
   {
    "date": "2027-06-10",
-   "id": "archer-reach-any-star"
+   "id": "illyrians"
   },
   {
    "date": "2027-06-11",
@@ -743,11 +743,11 @@
   },
   {
    "date": "2027-06-13",
-   "id": "koloth-krell"
+   "id": "sisko-kira-nerys"
   },
   {
    "date": "2027-06-14",
-   "id": "risa"
+   "id": "shran-plasma-rifles"
   },
   {
    "date": "2027-06-15",
@@ -779,11 +779,11 @@
   },
   {
    "date": "2027-06-22",
-   "id": "soval-vulcan-science-directorate"
+   "id": "pike-hit-it"
   },
   {
    "date": "2027-06-23",
-   "id": "koloth-iks-groth"
+   "id": "holosuite"
   },
   {
    "date": "2027-06-24",
@@ -791,7 +791,7 @@
   },
   {
    "date": "2027-06-25",
-   "id": "pike-hit-it"
+   "id": "soval-vulcan-science-directorate"
   },
   {
    "date": "2027-06-26",
@@ -799,7 +799,7 @@
   },
   {
    "date": "2027-06-27",
-   "id": "illyrians"
+   "id": "archer-reach-any-star"
   },
   {
    "date": "2027-06-28",
@@ -811,7 +811,7 @@
   },
   {
    "date": "2027-06-30",
-   "id": "rebner-pakled-planet"
+   "id": "energy-drain"
   },
   {
    "date": "2027-07-01",
@@ -819,7 +819,7 @@
   },
   {
    "date": "2027-07-02",
-   "id": "burnham-paul-stamets"
+   "id": "picard-deanna-troi"
   },
   {
    "date": "2027-07-03",
@@ -827,11 +827,11 @@
   },
   {
    "date": "2027-07-04",
-   "id": "rebner-reginod"
+   "id": "chancellor-gowron"
   },
   {
    "date": "2027-07-05",
-   "id": "sela-irw-terix"
+   "id": "argus-array"
   },
   {
    "date": "2027-07-06",
@@ -843,7 +843,7 @@
   },
   {
    "date": "2027-07-08",
-   "id": "burnham-uss-federation"
+   "id": "kirk-uss-enterprise-a"
   },
   {
    "date": "2027-07-09",
@@ -855,7 +855,7 @@
   },
   {
    "date": "2027-07-11",
-   "id": "argus-array"
+   "id": "sela-irw-terix"
   },
   {
    "date": "2027-07-12",
@@ -891,15 +891,15 @@
   },
   {
    "date": "2027-07-20",
-   "id": "sisko-self-replicating-mines"
+   "id": "picard-daystrom-institute"
   },
   {
    "date": "2027-07-21",
-   "id": "khan-from-hells-heart-i-stab-at-thee"
+   "id": "koloth-curzon-dax"
   },
   {
    "date": "2027-07-22",
-   "id": "sisko-people-of-bajor"
+   "id": "kelvas-docks"
   },
   {
    "date": "2027-07-23",
@@ -915,7 +915,7 @@
   },
   {
    "date": "2027-07-26",
-   "id": "soval-vlar"
+   "id": "pike-laan-noonien-singh"
   },
   {
    "date": "2027-07-27",
@@ -927,15 +927,15 @@
   },
   {
    "date": "2027-07-29",
-   "id": "pike-improbable-unstoppable-sensational"
+   "id": "gomtuu"
   },
   {
    "date": "2027-07-30",
-   "id": "energy-drain"
+   "id": "rebner-pakled-planet"
   },
   {
    "date": "2027-07-31",
-   "id": "pike-joseph-mbenga"
+   "id": "lieutenant-dax"
   },
   {
    "date": "2027-08-01",
@@ -943,7 +943,7 @@
   },
   {
    "date": "2027-08-02",
-   "id": "koloth-qonos"
+   "id": "picard-starbase-74"
   },
   {
    "date": "2027-08-03",
@@ -955,7 +955,7 @@
   },
   {
    "date": "2027-08-05",
-   "id": "picard-daystrom-institute"
+   "id": "sisko-self-replicating-mines"
   },
   {
    "date": "2027-08-06",
@@ -971,7 +971,7 @@
   },
   {
    "date": "2027-08-09",
-   "id": "freeman-kayshon"
+   "id": "soval-vlar"
   },
   {
    "date": "2027-08-10",
@@ -979,11 +979,11 @@
   },
   {
    "date": "2027-08-11",
-   "id": "picard-deanna-troi"
+   "id": "burnham-paul-stamets"
   },
   {
    "date": "2027-08-12",
-   "id": "khan-infiltrate"
+   "id": "unstable-wormhole"
   },
   {
    "date": "2027-08-13",
@@ -1003,7 +1003,7 @@
   },
   {
    "date": "2027-08-17",
-   "id": "kirk-montgomery-scotty-scott"
+   "id": "archer-commander-shran"
   },
   {
    "date": "2027-08-18",
@@ -1023,11 +1023,11 @@
   },
   {
    "date": "2027-08-22",
-   "id": "kirk-uss-enterprise-a"
+   "id": "burnham-uss-federation"
   },
   {
    "date": "2027-08-23",
-   "id": "riker-nepenthe"
+   "id": "ensign-boimler"
   },
   {
    "date": "2027-08-24",
@@ -1035,11 +1035,11 @@
   },
   {
    "date": "2027-08-25",
-   "id": "pike-dakrah"
+   "id": "georgiou-danby-connor"
   },
   {
    "date": "2027-08-26",
-   "id": "kelvas-docks"
+   "id": "pike-uss-enterprise"
   },
   {
    "date": "2027-08-27",
@@ -1047,19 +1047,19 @@
   },
   {
    "date": "2027-08-28",
-   "id": "freeman-a-fleet-of-30-california-class-ships"
+   "id": "sela-irw-valdore"
   },
   {
    "date": "2027-08-29",
-   "id": "pike-lt-spock"
+   "id": "phlox"
   },
   {
    "date": "2027-08-30",
-   "id": "holosuite"
+   "id": "koloth-iks-groth"
   },
   {
    "date": "2027-08-31",
-   "id": "archer-commander-shran"
+   "id": "kirk-montgomery-scotty-scott"
   },
   {
    "date": "2027-09-01",
@@ -1071,11 +1071,11 @@
   },
   {
    "date": "2027-09-03",
-   "id": "chancellor-gowron"
+   "id": "rebner-reginod"
   },
   {
    "date": "2027-09-04",
-   "id": "freeman-set-a-course"
+   "id": "biobed"
   },
   {
    "date": "2027-09-05",
@@ -1087,7 +1087,7 @@
   },
   {
    "date": "2027-09-07",
-   "id": "burnham-nivar"
+   "id": "moopsy"
   },
   {
    "date": "2027-09-08",
@@ -1099,11 +1099,11 @@
   },
   {
    "date": "2027-09-10",
-   "id": "picard-starbase-74"
+   "id": "koloth-qonos"
   },
   {
    "date": "2027-09-11",
-   "id": "archer-ambassador-soval"
+   "id": "soval-seleya-dkyr"
   },
   {
    "date": "2027-09-12",
@@ -1111,7 +1111,7 @@
   },
   {
    "date": "2027-09-13",
-   "id": "ensign-boimler"
+   "id": "riker-nepenthe"
   },
   {
    "date": "2027-09-14",
@@ -1123,7 +1123,7 @@
   },
   {
    "date": "2027-09-16",
-   "id": "gomtuu"
+   "id": "pike-improbable-unstoppable-sensational"
   },
   {
    "date": "2027-09-17",
@@ -1135,7 +1135,7 @@
   },
   {
    "date": "2027-09-19",
-   "id": "nova-fleet"
+   "id": "khan-ceti-alpha-v"
   },
   {
    "date": "2027-09-20",
@@ -1147,11 +1147,11 @@
   },
   {
    "date": "2027-09-22",
-   "id": "universal-translator"
+   "id": "soval-plomeek-tea"
   },
   {
    "date": "2027-09-23",
-   "id": "georgiou-class-c-shuttlecraft"
+   "id": "stone-of-gol"
   },
   {
    "date": "2027-09-24",
@@ -1159,7 +1159,7 @@
   },
   {
    "date": "2027-09-25",
-   "id": "khan-marla-mcgivers"
+   "id": "harry-mudd"
   },
   {
    "date": "2027-09-26",
@@ -1167,7 +1167,7 @@
   },
   {
    "date": "2027-09-27",
-   "id": "lieutenant-dax"
+   "id": "pike-joseph-mbenga"
   },
   {
    "date": "2027-09-28",
@@ -1211,15 +1211,15 @@
   },
   {
    "date": "2027-10-08",
-   "id": "georgiou-danby-connor"
+   "id": "pike-dakrah"
   },
   {
    "date": "2027-10-09",
-   "id": "stone-of-gol"
+   "id": "georgiou-class-c-shuttlecraft"
   },
   {
    "date": "2027-10-10",
-   "id": "moopsy"
+   "id": "burnham-nivar"
   },
   {
    "date": "2027-10-11",
@@ -1255,7 +1255,7 @@
   },
   {
    "date": "2027-10-19",
-   "id": "shran-commando-unit"
+   "id": "soval-vulcan"
   },
   {
    "date": "2027-10-20",
@@ -1267,19 +1267,19 @@
   },
   {
    "date": "2027-10-22",
-   "id": "soval-vulcan"
+   "id": "shran-commando-unit"
   },
   {
    "date": "2027-10-23",
-   "id": "sela-tomalak"
+   "id": "petra-aberdeen"
   },
   {
    "date": "2027-10-24",
-   "id": "sela-irw-valdore"
+   "id": "freeman-a-fleet-of-30-california-class-ships"
   },
   {
    "date": "2027-10-25",
-   "id": "picard-tamarians"
+   "id": "salt-vampires"
   },
   {
    "date": "2027-10-26",
@@ -1295,11 +1295,11 @@
   },
   {
    "date": "2027-10-29",
-   "id": "soval-plomeek-tea"
+   "id": "universal-translator"
   },
   {
    "date": "2027-10-30",
-   "id": "koloth-korax"
+   "id": "sisko-miles-obrien"
   },
   {
    "date": "2027-10-31",
@@ -1323,11 +1323,11 @@
   },
   {
    "date": "2027-11-05",
-   "id": "soval-seleya-dkyr"
+   "id": "archer-ambassador-soval"
   },
   {
    "date": "2027-11-06",
-   "id": "biobed"
+   "id": "freeman-set-a-course"
   },
   {
    "date": "2027-11-07",
@@ -1347,11 +1347,11 @@
   },
   {
    "date": "2027-11-11",
-   "id": "petra-aberdeen"
+   "id": "sela-tomalak"
   },
   {
    "date": "2027-11-12",
-   "id": "unstable-wormhole"
+   "id": "khan-infiltrate"
   },
   {
    "date": "2027-11-13",
@@ -1359,19 +1359,19 @@
   },
   {
    "date": "2027-11-14",
-   "id": "salt-vampires"
+   "id": "picard-tamarians"
   },
   {
    "date": "2027-11-15",
-   "id": "pike-una-number-one-chin-riley"
+   "id": "koloth-mara"
   },
   {
    "date": "2027-11-16",
-   "id": "pike-uss-enterprise"
+   "id": "sisko-people-of-bajor"
   },
   {
    "date": "2027-11-17",
-   "id": "pike-laan-noonien-singh"
+   "id": "freeman-kayshon"
   },
   {
    "date": "2027-11-18",
@@ -1391,7 +1391,7 @@
   },
   {
    "date": "2027-11-22",
-   "id": "harry-mudd"
+   "id": "khan-marla-mcgivers"
   },
   {
    "date": "2027-11-23",
@@ -1419,11 +1419,11 @@
   },
   {
    "date": "2027-11-29",
-   "id": "soval-timur"
+   "id": "risa"
   },
   {
    "date": "2027-11-30",
-   "id": "georgiou-kamran-gant"
+   "id": "kirk-hikaru-sulu"
   },
   {
    "date": "2027-12-01",
@@ -1431,7 +1431,7 @@
   },
   {
    "date": "2027-12-02",
-   "id": "freeman-red-alert"
+   "id": "commander-tysess"
   },
   {
    "date": "2027-12-03",
@@ -1439,7 +1439,7 @@
   },
   {
    "date": "2027-12-04",
-   "id": "kirk-hikaru-sulu"
+   "id": "georgiou-kamran-gant"
   },
   {
    "date": "2027-12-05",
@@ -1459,7 +1459,7 @@
   },
   {
    "date": "2027-12-09",
-   "id": "koloth-mara"
+   "id": "riker-gluonic-distortion"
   },
   {
    "date": "2027-12-10",
@@ -1467,7 +1467,7 @@
   },
   {
    "date": "2027-12-11",
-   "id": "phlox"
+   "id": "pike-lt-spock"
   },
   {
    "date": "2027-12-12",
@@ -1487,7 +1487,7 @@
   },
   {
    "date": "2027-12-16",
-   "id": "commander-tysess"
+   "id": "freeman-red-alert"
   },
   {
    "date": "2027-12-17",
@@ -1507,11 +1507,11 @@
   },
   {
    "date": "2027-12-21",
-   "id": "riker-gluonic-distortion"
+   "id": "pike-una-number-one-chin-riley"
   },
   {
    "date": "2027-12-22",
-   "id": "khan-ceti-alpha-v"
+   "id": "nova-fleet"
   },
   {
    "date": "2027-12-23",
@@ -1527,7 +1527,7 @@
   },
   {
    "date": "2027-12-26",
-   "id": "sisko-miles-obrien"
+   "id": "koloth-korax"
   },
   {
    "date": "2027-12-27",
