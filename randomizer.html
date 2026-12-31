@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ST:CC Captain Randomizer</title>
+<meta name="description" content="Draw a random captain or run a 5-Year Mission for Star Trek: Captain's Chair, from the boxes you own.">
+<link rel="canonical" href="https://periodic-agent.github.io/stcc-strategy/randomizer.html">
+<link href="https://fonts.googleapis.com/css2?family=Antonio:wght@600&family=Barlow+Condensed:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0e1a;--bg2:#0f1628;--line:rgba(122,138,170,.3);--text:#ccd6f0;--muted:#9fb0c8;--hdr:#06080f;--gold:#f0b323;--core:#4a9fd4;--tbg:#d44a4a;--sc:#c8a84b}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font:500 1.05rem/1.4 'Barlow Condensed',sans-serif;min-height:100vh}
+a{color:#7ec8f0;text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+nav{padding:.7rem 1.2rem;display:flex;gap:1.4rem;background:var(--hdr)}
+nav a{min-height:28px}
+header{background:var(--hdr);border-bottom:2px solid var(--gold);text-align:center;padding:.4rem 1rem 1.1rem}
+h1{font:600 clamp(1.6rem,6vw,2.3rem)/1.1 'Antonio',sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#fff}
+h1 span{color:#ffd166}
+main{max-width:760px;margin:0 auto;padding:1.1rem 1rem 2.5rem}
+.result{display:grid;grid-template-columns:112px 1fr;gap:1.1rem;align-items:center;min-height:148px;background:var(--bg2);border:1px solid var(--line);border-left:5px solid var(--c,var(--line));border-radius:8px;padding:1rem 1.2rem}
+.result img{width:112px;height:112px;object-fit:contain}
+.result.empty{grid-template-columns:1fr;text-align:center;color:var(--muted)}
+.name{font:600 clamp(1.7rem,7vw,2.6rem)/1.1 'Antonio',sans-serif;letter-spacing:.04em;text-transform:uppercase;color:#fff}
+.box{color:var(--c);font-weight:600}
+.links{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.6rem}
+.links a,.links button{display:inline-flex;align-items:center;min-height:44px}
+.links a{border:1px solid var(--line);border-radius:6px;padding:.45rem .8rem;color:var(--text)}
+.links a:hover{border-color:var(--gold)}
+#draw{display:block;width:100%;min-height:58px;margin:.8rem 0 1.4rem;border:0;border-radius:8px;background:var(--gold);color:#06080f;font:600 1.25rem 'Antonio',sans-serif;letter-spacing:.08em;text-transform:uppercase}
+#draw:disabled{opacity:.4;cursor:default}
+.lead{color:var(--muted);margin-bottom:.8rem}
+.grp{margin-bottom:1rem}
+.gh{display:flex;align-items:center;justify-content:space-between;width:100%;min-height:44px;background:none;border:0;border-bottom:1px solid var(--c);margin-bottom:.5rem;text-align:left}
+.gh b{font:600 1.05rem 'Antonio',sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--c)}
+.gh span{color:var(--muted)}
+.caps{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:.45rem}
+.cap{display:flex;align-items:center;gap:.4rem;min-height:48px;padding:.2rem .45rem;background:var(--bg2);border:1px solid var(--c);border-radius:6px;overflow:hidden;font-weight:600}
+.cap img{width:34px;height:40px;object-fit:contain;flex:none}
+.cap[aria-pressed=false]{border-color:var(--line);border-style:dashed;color:var(--muted);text-decoration:line-through}
+.cap[aria-pressed=false] img{filter:grayscale(1);opacity:.35}
+[hidden]{display:none!important}
+.seg{display:flex;margin-bottom:1rem}.seg button{flex:1 1 0;min-height:50px;background:#1a2236;border:1px solid var(--line);font-weight:600;padding:0 .4rem}
+.seg button:first-child{border-radius:8px 0 0 8px}.seg button:last-child{border-radius:0 8px 8px 0;border-left:0}.seg button[aria-pressed=true]{background:#d7dce6;color:#06080f}
+.fld{margin-bottom:.8rem}.fld label{display:block;color:var(--muted);margin-bottom:.25rem}.fld div{display:flex;gap:.5rem}
+select,.plain{min-height:48px;background:#1a2236;border:1px solid var(--line);border-radius:8px;padding:0 .8rem;font:inherit;color:inherit}select{flex:1 1 0;min-width:0}
+.gold{display:block;width:100%;min-height:58px;margin:.8rem 0;border:0;border-radius:8px;background:var(--gold);color:#06080f;font:600 1.25rem 'Antonio',sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.gold:disabled{opacity:.4;cursor:default}
+.stat{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;margin-bottom:.8rem}.stat div{background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:.5rem .6rem;text-align:center;color:var(--muted);line-height:1.2}.stat b{display:block;color:#fff;font:600 1.15rem 'Antonio',sans-serif;letter-spacing:.03em}
+.two{display:flex;gap:.5rem;margin:.8rem 0}.two button{flex:1 1 0;min-height:54px;border-radius:8px;border:1px solid var(--line);background:#1a2236;font-weight:600}.two .w{background:#1f6b49;border-color:#4ac48a;color:#fff}
+.diff{margin-top:.25rem}.diff b{color:#fff}
+.log{width:100%;border-collapse:collapse;margin:.4rem 0 .8rem}.log td{padding:.4rem .3rem;border-top:1px solid var(--line)}.log td:last-child{text-align:right;font-weight:600}.log .win{color:#4ac48a}.log .los{color:#f07e7e}
+.help{background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:.7rem .9rem;margin-bottom:.8rem}.help p+p{margin-top:.5em}.two .q{flex:0 0 54px}#ylink{width:100%;min-height:44px;margin-bottom:.8rem;background:#1a2236;border:1px solid var(--line);border-radius:8px;color:inherit;font:inherit;padding:0 .7rem}
+.sub{font:600 1.05rem 'Antonio',sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:1.2rem}
+footer{text-align:center;color:var(--muted);font-size:.88rem;padding:1.4rem 1rem;border-top:1px solid rgba(255,255,255,.06)}
+@media(max-width:480px){.result{grid-template-columns:88px 1fr;gap:.8rem;padding:.8rem}.result img{width:88px;height:96px}.caps{grid-template-columns:repeat(3,1fr)}.cap{font-size:.95rem;gap:.25rem;padding:.2rem .3rem}.cap img{width:28px}}
+</style>
+</head>
+<body>
+<nav><a href="index.html">&#8592; Compendium</a><a href="cards.html">Card Scanner</a></nav>
+<header><h1>Captain <span>Randomizer</span></h1></header>
+<main>
+<div class="seg" role="group" aria-label="What to draw"><button id="t1">One captain</button><button id="t5">5-Year Mission</button></div>
+<div id="one">
+<div id="result" class="result empty" role="status" aria-live="polite"></div>
+<button id="draw">Draw a captain</button>
+</div>
+<div id="ym"></div>
+<p class="lead">Tap a captain to leave it out, or a box name to switch the whole box.</p>
+<div id="boxes"></div>
+</main>
+<footer>Website and Card Database by Periodic Agent<br>Star Trek: Captain's Chair is designed by D&aacute;vid Turczi and Nigel Buckle (To Boldly Go: with Adam Turczi) and published by WizKids. Card images &copy; WizKids. Star Trek and related marks are trademarks of CBS Studios Inc.</footer>
+<script>
+const BOXES=[
+ ['Core Box','--core',['Picard','Shran','Koloth','Sisko','Sela','Burnham']],
+ ['To Boldly Go','--tbg',['Georgiou','Soval','Kirk','Archer','Rebner','Khan']],
+ ['Second Contact','--sc',['Riker','Pike','Freeman']]
+];
+const NO_GUIDE=['riker','pike','freeman'];
+const KEY='stcc-randomizer';
+const $=id=>document.getElementById(id);
+const all=BOXES.flatMap(b=>b[2].map(n=>({n,id:n.toLowerCase(),box:b[0],c:b[1]})));
+const pic=id=>'img/chips/cap-'+id+'.png';
+let out=new Set();
+try{out=new Set(JSON.parse(localStorage.getItem(KEY)||'[]').filter(i=>all.some(c=>c.id===i)));}catch(e){}
+const fromHash=()=>all.find(c=>'#captain='+c.id===location.hash)||null;
+let cur=fromHash();
+
+function show(){
+  const r=$('result');
+  if(!cur){r.className='result empty';r.style.removeProperty('--c');r.textContent='Who takes the chair?';return;}
+  r.className='result';r.style.setProperty('--c','var('+cur.c+')');
+  r.innerHTML='<img src="'+pic(cur.id)+'" alt=""><div><div class="name">'+cur.n+'</div><div class="box">'+cur.box+'</div><div class="links">'+
+    (NO_GUIDE.includes(cur.id)?'':'<a href="'+cur.id+'.html">Guide</a>')+'<a href="travel.html#captain='+cur.id+'">Travel Kit</a></div></div>';
+}
+function pool(){
+  $('boxes').innerHTML=BOXES.map((b,i)=>{
+    const n=b[2].filter(c=>!out.has(c.toLowerCase())).length;
+    return '<section class="grp" style="--c:var('+b[1]+')"><button class="gh" data-b="'+i+'" aria-pressed="'+(n>0)+'"><b>'+b[0]+'</b><span>'+n+' of '+b[2].length+' in</span></button><div class="caps">'+
+      b[2].map(c=>{const id=c.toLowerCase();return '<button class="cap" data-c="'+id+'" aria-pressed="'+!out.has(id)+'"><img src="'+pic(id)+'" alt="">'+c+'</button>';}).join('')+'</div></section>';
+  }).join('');
+  if(ymOn()) drawYm();
+  $('draw').disabled=out.size===all.length;
+  $('draw').textContent=out.size===all.length?'No captain left in':cur?'Draw again':'Draw a captain';
+}
+function one(p,not){
+  if(p.length>1&&not) p=p.filter(c=>c.id!==not);
+  if(!p.length) return null;
+  const lim=Math.floor(4294967296/p.length)*p.length,u=new Uint32Array(1);
+  do crypto.getRandomValues(u); while(u[0]>=lim);
+  return p[u[0]%p.length];
+}
+function pick(){
+  const c=one(all.filter(c=>!out.has(c.id)),cur&&cur.id);
+  if(!c) return;
+  cur=c;
+  try{history.replaceState(null,'','#captain='+cur.id);}catch(e){}
+  show();pool();
+}
+$('draw').onclick=pick;
+$('boxes').onclick=e=>{
+  const b=e.target.closest('button');if(!b)return;let sel;
+  if(b.dataset.c){const i=b.dataset.c;out.has(i)?out.delete(i):out.add(i);sel='[data-c="'+i+'"]';}
+  else{const ids=BOXES[b.dataset.b][2].map(c=>c.toLowerCase());const on=ids.some(i=>!out.has(i));ids.forEach(i=>on?out.add(i):out.delete(i));sel='[data-b="'+b.dataset.b+'"]';}
+  try{localStorage.setItem(KEY,JSON.stringify([...out]));}catch(e){}
+  pool();$('boxes').querySelector(sel).focus({preventScroll:true});
+};
+
+const MODES=['Set Phasers to Stun','Yellow Alert','Gates of Sto\u2019Vo\u2019Kor','The Kobayashi Maru'];
+const RANKS=['Ensign','Lieutenant','Commander','Captain','Commodore','Admiral'];
+const DIFF=[[0,1,2,3,3],[1,2,3,3,5],[2,3,5,5,5],[5,5,5,5,5]];
+const YKEY='stcc-5ym';
+const byId=i=>all.find(c=>c.id===i);
+function readYm(t){
+  const m=String(t||'').match(/^([a-z]+)\.([0-3])\.([a-z,-]*)\.([a-z]*)$/);if(!m||!byId(m[1])||(m[4]&&!byId(m[4])))return null;
+  const log=m[3]?m[3].split(',').map(x=>x.split('-')):[];
+  if(log.length>10||log.some(x=>x.length!==2||!byId(x[0])||!/^[wl]$/.test(x[1])))return null;
+  return {me:m[1],mode:+m[2],log,opp:m[4]};
+}
+const ymText=()=>[Y.me,Y.mode,Y.log.map(x=>x.join('-')).join(','),Y.opp].join('.');
+const ymHash=()=>readYm((location.hash.match(/^#5ym=(.+)$/)||[])[1]);
+const storedYm=()=>{try{return readYm(localStorage.getItem(YKEY));}catch(e){return null;}};
+function newest(h){
+  const k=storedYm();if(!h)return k;
+  const t=x=>x.log.map(l=>l.join('-')).join(',');
+  return k&&k.me===h.me&&k.mode===h.mode&&k.log.length>h.log.length&&t(k).startsWith(t(h))?k:h;
+}
+let Y=newest(ymHash());
+let tab5=/^#5ym/.test(location.hash),draft={me:'picard',mode:0};
+function ymOn(){return tab5;}
+const wins=()=>Y.log.filter(x=>x[1]==='w').length;
+const foes=()=>all.filter(c=>c.id!==Y.me&&!out.has(c.id)&&!Y.log.some(x=>x[0]===c.id&&x[1]==='w'));
+function keepYm(){
+  try{Y?localStorage.setItem(YKEY,ymText()):localStorage.removeItem(YKEY);}catch(e){}
+  try{history.replaceState(null,'','#5ym'+(Y?'='+ymText():''));}catch(e){}
+}
+function drawYm(){
+  const el=$('ym');
+  if(!Y){
+    el.innerHTML='<div class="fld"><label for="yme">Your captain for the whole campaign</label><div><select id="yme">'+BOXES.map(b=>'<optgroup label="'+b[0]+'">'+b[2].map(c=>'<option value="'+c.toLowerCase()+'"'+(c.toLowerCase()===draft.me?' selected':'')+'>'+c+'</option>').join('')+'</optgroup>').join('')+'</select><button class="plain" data-y="rme">Random</button></div></div>'+
+     '<div class="fld"><label for="ymo">Mode, from easiest to hardest</label><div><select id="ymo">'+MODES.map((m,i)=>'<option value="'+i+'"'+(i===draft.mode?' selected':'')+'>'+m+'</option>').join('')+'</select></div></div><button class="gold" data-y="start">Start the campaign</button>';
+    return;
+  }
+  const w=wins(),n=Y.log.length,me=byId(Y.me),end=w===5||n===10,left=foes(),o=byId(Y.opp);
+  let h='<div class="stat"><div>Captain<b>'+me.n+'</b></div><div>Rank<b>'+RANKS[w]+'</b></div><div>'+(end?'Assignments<b>'+n+'</b>':'Assignment<b>'+(n+1)+' of 10</b>')+'</div></div>';
+  if(end) h+='<div class="result empty"><div><div class="name">'+(w===5?'Admiral':'Mission over')+'</div>'+(w===5?'Campaign won in '+n+' assignments.':'You finish as '+RANKS[w]+', with '+w+(w===1?' win':' wins')+' out of 10.')+'</div></div>';
+  else if(o) h+='<div class="result" style="--c:var('+o.c+')"><img src="'+pic(o.id)+'" alt=""><div><div class="name">'+o.n+'</div><div class="diff">Bot difficulty: <b>'+RANKS[DIFF[Y.mode][w]]+'</b></div><div class="links"><a href="travel.html#captain='+Y.me+'&amp;bot='+o.id+'&amp;ym='+DIFF[Y.mode][w]+'!'+ymText()+'">Travel Kit</a><button class="plain" data-y="opp"'+(left.length<2?' disabled':'')+'>Draw again</button></div></div></div><div class="two"><button class="w" data-y="w">I won</button><button data-y="l">I lost or tied</button></div>';
+  else h+='<div class="result empty">'+(left.length?left.length+(left.length===1?' opponent':' opponents')+' left to draw. Bot difficulty: '+RANKS[DIFF[Y.mode][w]]+'.':'No opponent left to draw. Put some captains back in below.')+'</div><button class="gold" data-y="opp"'+(left.length?'':' disabled')+'>Draw the next opponent</button>';
+  if(n) h+='<div class="sub">Log</div><table class="log">'+Y.log.map((x,i)=>'<tr><td>'+(i+1)+'</td><td>'+byId(x[0]).n+'</td><td class="'+(x[1]==='w'?'win':'los')+'">'+(x[1]==='w'?'Won':'Lost or tied')+'</td></tr>').join('')+'</table>';
+  h+='<div class="two"><button data-y="undo"'+(n?'':' disabled')+'>Undo last result</button><button data-y="new">New campaign</button></div><div class="two"><button data-y="copy">Copy save link</button><button class="q" data-y="help" aria-label="How saving works" aria-expanded="false">?</button></div><div role="status" id="ymsg"></div><input id="ylink" readonly hidden aria-label="Save link"><div class="help" id="yhelp" hidden><p><b>This browser saves your campaign</b> after every tap.</p><p><b>The save link holds the whole campaign.</b> Copy it and keep it in a note or a message to yourself. It opens the campaign on any device, exactly as it was when you copied it, so copy it again after each game.</p><p>If you clear your browser data or use a private window, only the link can bring it back. Nothing is sent to us.</p></div><p class="lead">'+MODES[Y.mode]+'. A captain you have beaten is not drawn again.</p>';
+  el.innerHTML=h;
+}
+function tabs(){$('t1').setAttribute('aria-pressed',!tab5);$('t5').setAttribute('aria-pressed',tab5);$('one').hidden=tab5;$('ym').hidden=!tab5;}
+$('t1').onclick=()=>{tab5=false;try{history.replaceState(null,'',cur?'#captain='+cur.id:location.pathname);}catch(e){}tabs();show();pool();};
+$('t5').onclick=()=>{tab5=true;keepYm();tabs();pool();};
+$('ym').addEventListener('change',e=>{if(e.target.id==='yme')draft.me=e.target.value;if(e.target.id==='ymo')draft.mode=+e.target.value;});
+$('ym').addEventListener('click',e=>{
+  const b=e.target.closest('[data-y]');if(!b)return;const a=b.dataset.y;
+  if(a==='rme'){const c=one(all.filter(c=>!out.has(c.id)),draft.me);if(c)draft.me=c.id;}
+  else if(a==='start')Y={me:draft.me,mode:draft.mode,log:[],opp:''};
+  else if(a==='opp'){const c=one(foes(),Y.opp);if(c)Y.opp=c.id;}
+  else if(a==='help'){const h=$('yhelp');h.hidden=!h.hidden;b.setAttribute('aria-expanded',!h.hidden);return;}
+  else if(a==='copy'){
+    const u=location.href,i=$('ylink');i.value=u;i.hidden=false;
+    const say=t=>{$('ymsg').textContent=t;};
+    if(navigator.clipboard)navigator.clipboard.writeText(u).then(()=>say('Save link copied.'),()=>{i.select();say('Copy this link to resume on any device.');});else{i.select();say('Copy this link to resume on any device.');}
+    return;
+  }
+  else if(a==='undo'){const l=Y.log.pop();Y.opp=l[0];}
+  else if(a==='new'){if(b.dataset.sure||!Y.log.length){draft={me:Y.me,mode:Y.mode};Y=null;}else{b.dataset.sure='1';b.textContent='Tap again to erase';return;}}
+  else{Y.log.push([Y.opp,a]);Y.opp='';}
+  if(Y||a==='new')keepYm();
+  drawYm();
+});
+window.addEventListener('hashchange',()=>{tab5=/^#5ym/.test(location.hash);if(tab5){Y=newest(ymHash())||Y;keepYm();}else cur=fromHash();tabs();show();pool();});
+if(tab5)keepYm();
+tabs();show();pool();
+</script>
+<script data-goatcounter="https://stcc-compendium.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

@@ -419,6 +419,15 @@
   .entry-suit.suit-person { filter: drop-shadow(0 0 2px rgba(0,0,0,0.6)); }
   .section-note { font-family: 'Barlow Condensed', sans-serif; font-weight: 500; font-size: 0.85rem; color: var(--muted); margin: 0.2rem 0 0.9rem; }
 
+  .tools-frame { padding-bottom: 1.1rem; }
+  .tools-frame .guides-head { margin-bottom: 1rem; }
+  .tool-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0.6rem; }
+  .tool-entry { display: block; background: var(--bg2); border: 1px solid rgba(240,179,35,0.28); border-radius: 6px; padding: 0.7rem 0.95rem; text-decoration: none; transition: border-color 0.2s, background 0.2s; }
+  .tool-entry:hover { background: var(--bg3); border-color: var(--hdr-gold); }
+  .tool-entry:focus-visible { outline: 2px solid var(--hdr-gold); outline-offset: 2px; }
+  .tool-name { display: block; font-weight: 600; font-size: 1.12rem; letter-spacing: 0.04em; color: #fff; line-height: 1.25; }
+  .tool-sub { display: block; font-size: 0.9rem; color: #9fb0c8; }
+  @media (max-width: 620px) { .tool-grid { grid-template-columns: 1fr 1fr; gap: 0.45rem; } .tool-entry:first-child { grid-column: 1 / -1; } .tool-entry { padding: 0.6rem 0.65rem; } .tool-name { font-size: 1.05rem; letter-spacing: 0.02em; } }
   .hero::before { display: none; }
   .entry:focus-visible, .scanner-banner:focus-visible { outline: 2px solid var(--hdr-gold); outline-offset: 2px; }
 </style>
@@ -429,7 +438,7 @@
   <div class="hero-eyebrow">Strategy Compendium</div>
   <h1 class="hero-title">Star Trek: Captain's <span>Chair</span></h1>
   <div class="hero-note">Website and Card Database by Periodic Agent &middot; Guides by Matthew McCue</div>
-  <div class="hero-date">Last updated 4 Nov 2026</div>
+  <div class="hero-date">Last updated 31 Dec 2026</div>
 </header>
 
 <main class="toc">
@@ -443,7 +452,29 @@
     <div class="scanner-launch">Launch</div>
   </a>
 
-  <section class="guides-frame">
+  <section class="guides-frame tools-frame" id="tools">
+  <div class="guides-head">
+    <div>
+      <div class="scanner-title">Game <span>Tools</span></div>
+    </div>
+  </div>
+  <div class="tool-grid">
+    <a href="travel.html" class="tool-entry">
+      <span class="tool-name">Travel Kit</span>
+      <span class="tool-sub">Bring only decks and a box of commons</span>
+    </a>
+    <a href="randomizer.html" class="tool-entry">
+      <span class="tool-name">Captain Randomizer</span>
+      <span class="tool-sub">Quick start a 5YM</span>
+    </a>
+    <a href="archer-scoring.html" class="tool-entry">
+      <span class="tool-name">Archer Scoring</span>
+      <span class="tool-sub">Endgame VP</span>
+    </a>
+  </div>
+  </section>
+
+  <section class="guides-frame" id="guides">
   <div class="guides-head">
     <div>
       <div class="scanner-kicker">Guide Library &middot; <span id="guide-count">33</span> guides</div>
@@ -720,7 +751,7 @@
   </section>
 
 </main>
-<script>document.getElementById("guide-count").textContent=document.querySelectorAll("main .entry:not(.soon)").length;</script>
+<script>document.getElementById("guide-count").textContent=document.querySelectorAll("#guides .entry:not(.soon)").length;</script>
 
 <footer>
   Website and Card Database by Periodic Agent &middot; Guides by Matthew McCue<br>
