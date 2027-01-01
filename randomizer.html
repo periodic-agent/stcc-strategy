@@ -50,7 +50,7 @@ select,.plain{min-height:48px;background:#1a2236;border:1px solid var(--line);bo
 .gold:disabled{opacity:.4;cursor:default}
 .stat{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;margin-bottom:.8rem}.stat div{background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:.5rem .6rem;text-align:center;color:var(--muted);line-height:1.2}.stat b{display:block;color:#fff;font:600 1.15rem 'Antonio',sans-serif;letter-spacing:.03em}
 .two{display:flex;gap:.5rem;margin:.8rem 0}.two button{flex:1 1 0;min-height:54px;border-radius:8px;border:1px solid var(--line);background:#1a2236;font-weight:600}.two .w{background:#1f6b49;border-color:#4ac48a;color:#fff}
-.diff{margin-top:.25rem}.diff b{color:#fff}
+.diff{margin-top:.25rem}.diff b{background:var(--s);color:#111;border-radius:4px;padding:0 .4em;font-weight:600}
 .log{width:100%;border-collapse:collapse;margin:.4rem 0 .8rem}.log td{padding:.4rem .3rem;border-top:1px solid var(--line)}.log td:last-child{text-align:right;font-weight:600}.log .win{color:#4ac48a}.log .los{color:#f07e7e}
 .help{background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:.7rem .9rem;margin-bottom:.8rem}.help p+p{margin-top:.5em}.two .q{flex:0 0 54px}#ylink{width:100%;min-height:44px;margin-bottom:.8rem;background:#1a2236;border:1px solid var(--line);border-radius:8px;color:inherit;font:inherit;padding:0 .7rem}
 .sub{font:600 1.05rem 'Antonio',sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:1.2rem}
@@ -131,6 +131,7 @@ $('boxes').onclick=e=>{
 const MODES=['Set Phasers to Stun','Yellow Alert','Gates of Sto\u2019Vo\u2019Kor','The Kobayashi Maru'];
 const RANKS=['Ensign','Lieutenant','Commander','Captain','Commodore','Admiral'];
 const DIFF=[[0,1,2,3,3],[1,2,3,3,5],[2,3,5,5,5],[5,5,5,5,5]];
+const TINT={0:'#ef9b20',1:'#b2dcaf',2:'#f1f3d4',3:'#f29955',5:'#c9554a'};
 const YKEY='stcc-5ym';
 const byId=i=>all.find(c=>c.id===i);
 function readYm(t){
@@ -166,7 +167,7 @@ function drawYm(){
   const w=wins(),n=Y.log.length,me=byId(Y.me),end=w===5||n===10,left=foes(),o=byId(Y.opp);
   let h='<div class="stat"><div>Captain<b>'+me.n+'</b></div><div>Rank<b>'+RANKS[w]+'</b></div><div>'+(end?'Assignments<b>'+n+'</b>':'Assignment<b>'+(n+1)+' of 10</b>')+'</div></div>';
   if(end) h+='<div class="result empty"><div><div class="name">'+(w===5?'Admiral':'Mission over')+'</div>'+(w===5?'Campaign won in '+n+' assignments.':'You finish as '+RANKS[w]+', with '+w+(w===1?' win':' wins')+' out of 10.')+'</div></div>';
-  else if(o) h+='<div class="result" style="--c:var('+o.c+')"><img src="'+pic(o.id)+'" alt=""><div><div class="name">'+o.n+'</div><div class="diff">Bot difficulty: <b>'+RANKS[DIFF[Y.mode][w]]+'</b></div><div class="links"><a href="travel.html#captain='+Y.me+'&amp;bot='+o.id+'&amp;ym='+DIFF[Y.mode][w]+'!'+ymText()+'">Travel Kit</a><button class="plain" data-y="opp"'+(left.length<2?' disabled':'')+'>Draw again</button></div></div></div><div class="two"><button class="w" data-y="w">I won</button><button data-y="l">I lost or tied</button></div>';
+  else if(o) h+='<div class="result" style="--c:var('+o.c+')"><img src="'+pic(o.id)+'" alt=""><div><div class="name">'+o.n+'</div><div class="diff">Bot difficulty: <b style="--s:'+TINT[DIFF[Y.mode][w]]+'">'+RANKS[DIFF[Y.mode][w]]+'</b></div><div class="links"><a href="travel.html#captain='+Y.me+'&amp;bot='+o.id+'&amp;ym='+DIFF[Y.mode][w]+'!'+ymText()+'">Travel Kit</a><button class="plain" data-y="opp"'+(left.length<2?' disabled':'')+'>Draw again</button></div></div></div><div class="two"><button class="w" data-y="w">I won</button><button data-y="l">I lost or tied</button></div>';
   else h+='<div class="result empty">'+(left.length?left.length+(left.length===1?' opponent':' opponents')+' left to draw. Bot difficulty: '+RANKS[DIFF[Y.mode][w]]+'.':'No opponent left to draw. Put some captains back in below.')+'</div><button class="gold" data-y="opp"'+(left.length?'':' disabled')+'>Draw the next opponent</button>';
   if(n) h+='<div class="sub">Log</div><table class="log">'+Y.log.map((x,i)=>'<tr><td>'+(i+1)+'</td><td>'+byId(x[0]).n+'</td><td class="'+(x[1]==='w'?'win':'los')+'">'+(x[1]==='w'?'Won':'Lost or tied')+'</td></tr>').join('')+'</table>';
   h+='<div class="two"><button data-y="undo"'+(n?'':' disabled')+'>Undo last result</button><button data-y="new">New campaign</button></div><div class="two"><button data-y="copy">Copy save link</button><button class="q" data-y="help" aria-label="How saving works" aria-expanded="false">?</button></div><div role="status" id="ymsg"></div><input id="ylink" readonly hidden aria-label="Save link"><div class="help" id="yhelp" hidden><p><b>This browser saves your campaign</b> after every tap.</p><p><b>The save link holds the whole campaign.</b> Copy it and keep it in a note or a message to yourself. It opens the campaign on any device, exactly as it was when you copied it, so copy it again after each game.</p><p>If you clear your browser data or use a private window, only the link can bring it back. Nothing is sent to us.</p></div><p class="lead">'+MODES[Y.mode]+'. A captain you have beaten is not drawn again.</p>';
