@@ -32,8 +32,8 @@ h1 span{color:#ffd166}
 .seat img{width:52px;height:52px;object-fit:contain;flex:none}
 select{flex:1 1 100px;min-width:0;font-family:'Antonio',sans-serif;font-size:1.1rem;text-transform:uppercase;letter-spacing:.05em}
 option,optgroup{text-transform:none}
-.go{display:block;width:100%;min-height:58px;margin-top:16px;border:0;background:var(--gold);color:#06080f;font-size:1.2rem;letter-spacing:.08em;text-transform:uppercase}
-.back{display:block;width:100%;margin-top:10px}
+.go:disabled{opacity:.35}.go{display:block;width:100%;min-height:58px;margin-top:16px;border:0;background:var(--gold);color:#06080f;font-size:1.2rem;letter-spacing:.08em;text-transform:uppercase}
+.back{display:block;width:100%;min-height:54px;border-color:var(--gold);line-height:1.2}.back b{color:#fff;font-weight:600}.ng{margin-top:0;font-size:1rem}.back:not([hidden])+.ng{margin-top:22px}
 h2{font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:16px 0 6px}
 #play{max-width:760px;margin:0 auto;padding:10px 14px 24px}
 #boards{display:grid;gap:0 28px}
@@ -124,12 +124,13 @@ footer{text-align:center;color:var(--muted);font-size:.88rem;padding:1.4rem 1rem
 <div id="setup">
 <header><h1>Travel <span>Kit</span></h1><p>Crew boards, resources, Stardate and Bot cards. Bring your decks, the common cards, and your Ship and Away Team tokens.</p></header>
 <div class="form">
+<button class="back" id="resume"></button>
+<h2 class="ng">New game</h2>
 <div class="seg modes" role="group" aria-label="Number of players"><button data-mode="1">Cadet Training</button><button data-mode="2">2 players</button><button data-mode="b">1 player + Bot</button></div>
 <div id="scamp"></div>
 <div id="seats"></div>
-<p class="skip">Random skips the captains you left out in the <a href="randomizer.html">Captain Randomizer</a>.</p>
+<p class="skip" id="skip">Random skips the captains you left out in the <a href="randomizer.html">Captain Randomizer</a>.</p>
 <button class="go ant" id="go">Start</button>
-<button class="back" id="resume">Back to the game in progress</button>
 </div>
 </div>
 <main id="play">
@@ -210,7 +211,8 @@ function address(h){try{history.replaceState(null,'',h||location.pathname+locati
 
 let G=fromHash()||decode(get(KEY));
 let past=[];
-const form={mode:'1',c:['Picard','Shran'],s:['b','b'],y:'',lv:0};
+const blank=()=>({mode:'',c:['',''],s:['b','b'],y:'',lv:0});
+let form=blank();
 const inCampaign=()=>{const m=form.y.match(YRE);return m&&form.mode==='b'&&form.c[0].toLowerCase()===m[1]&&form.c[1].toLowerCase()===m[3]?form.y:'';};
 
 function rnd(n){const lim=Math.floor(4294967296/n)*n,u=new Uint32Array(1);do crypto.getRandomValues(u);while(u[0]>=lim);return u[0]%n;}
@@ -222,15 +224,17 @@ function randomCaptain(i){
 }
 function drawSetup(){
   document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.mode===form.mode));
-  if(form.mode!=='1'&&form.c[0]===form.c[1]) form.c[1]=NAMES.find(c=>c!==form.c[0]);
-  const n=form.mode==='1'?1:2;
+  const n=!form.mode?0:form.mode==='1'?1:2;
   $('seats').innerHTML=[...Array(n).keys()].map(i=>{
-    const bot=i===1&&form.mode==='b',c=form.c[i],fixed=!!CAPS[c].traits,side=fixed?'a':form.s[i];
-    return `<div class="seat"><div class="ant">${bot?'The Bot':n===1||form.mode==='b'?'You':'Player '+(i+1)}</div><div class="row"><img src="${CAPS[c].icon}" alt=""><select data-seat="${i}" aria-label="Captain">${BOXES.map(([b,cs])=>`<optgroup label="${b}">${cs.map(x=>`<option${x===c?' selected':''}>${x}</option>`).join('')}</optgroup>`).join('')}</select><button data-rnd="${i}">Random</button></div>`+
+    const bot=i===1&&form.mode==='b',c=form.c[i],fixed=!!c&&!!CAPS[c].traits,side=fixed?'a':form.s[i];
+    return `<div class="seat"><div class="ant">${bot?'The Bot':n===1||form.mode==='b'?'You':'Player '+(i+1)}</div><div class="row">${c?`<img src="${CAPS[c].icon}" alt="">`:''}<select data-seat="${i}" aria-label="Captain">${c?'':'<option value="" selected disabled>Choose a captain</option>'}${BOXES.map(([b,cs])=>`<optgroup label="${b}">${cs.map(x=>`<option${x===c?' selected':''}>${x}</option>`).join('')}</optgroup>`).join('')}</select><button data-rnd="${i}">Random</button></div>`+
       (bot?`<div class="row"><label for="lv">Difficulty</label><select id="lv" style="--s:${TINT['b'+form.lv]}" ${inCampaign()?'disabled':''}>${LEVELS.map((l,j)=>`<option value="${j}"${j===form.lv?' selected':''}>${l}</option>`).join('')}</select></div>`:`<div class="row"><div class="seg" role="group" aria-label="Crew board side"><button data-side="b" data-i="${i}" aria-pressed="${side==='b'}" ${fixed?'disabled':''}>Basic side</button><button data-side="a" data-i="${i}" aria-pressed="${side==='a'}">Advanced side</button></div></div>`)+'</div>';
   }).join('');
-  $('scamp').innerHTML=campaign(inCampaign(),false);
+  $('scamp').innerHTML=n?campaign(inCampaign(),false):'<p class="skip">'+(form.c[0]?'<b>'+form.c[0]+'</b> is picked. ':'')+'Choose how you play.</p>';
+  $('skip').hidden=!n;
+  $('go').hidden=!n;$('go').disabled=form.c.slice(0,n).some(c=>!c);
   $('resume').hidden=!G;
+  if(G)$('resume').innerHTML='Continue your last game: <b>'+G.p.map((x,i)=>x.c+(G.mode==='b'&&i?' (Bot)':'')).join(' vs ')+(G.mode==='1'?', Cadet Training':'')+'</b>';
 }
 function showSetup(){$('setup').hidden=false;$('play').hidden=true;drawSetup();window.scrollTo(0,0);}
 function showPlay(){$('setup').hidden=true;$('play').hidden=false;draw();window.scrollTo(0,0);}
@@ -349,11 +353,11 @@ $('boards').addEventListener('click',e=>{
 $('stick').addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b)return;
   if(b.dataset.view){G.view=+b.dataset.view;draw();window.scrollTo(0,0);$('stick').querySelector('[data-view="'+G.view+'"]').focus({preventScroll:true});}
-  else if(past.length){const view=G.view;G=JSON.parse(past.pop());G.view=view===1&&!G.p[1]?0:view;draw();$('undo').focus({preventScroll:true});}
+  else if(past.length){G=JSON.parse(past.pop());draw();$('undo').focus({preventScroll:true});}
 });
 $('pool').onclick=()=>act(g=>g.r=g.r?0:1);
 $('q').onclick=()=>{const h=$('help');h.hidden=!h.hidden;$('q').setAttribute('aria-expanded',!h.hidden);if(!h.hidden)h.scrollIntoView({block:'center'});};
-$('new').onclick=()=>{form.y='';form.lv=G.lv;form.mode=G.mode;G.p.forEach((s,i)=>{form.c[i]=s.c;form.s[i]=CAPS[s.c].traits?form.s[i]:s.s;});address('');showSetup();};
+$('new').onclick=()=>{form=blank();address('');showSetup();};
 $('copy').onclick=async()=>{
   const u=location.href;$('link').value=u;$('link').hidden=false;
   try{await navigator.clipboard.writeText(u);$('msg').textContent='Save link copied. Open it on any device to resume.';}
@@ -376,8 +380,8 @@ $('setup').addEventListener('click',e=>{
 $('seats').addEventListener('change',e=>{if(e.target.id==='lv'){form.lv=+e.target.value;e.target.style.setProperty('--s',TINT['b'+form.lv]);return;}const i=e.target.dataset.seat;if(i!==undefined){if(form.c[1-i]===e.target.value)form.c[1-i]=form.c[+i];form.c[+i]=e.target.value;drawSetup();$('seats').querySelector('[data-seat="'+i+'"]').focus({preventScroll:true});}});
 function route(){
   const [c,bot,y]=asked();
-  if(c){form.c[0]=c;form.y=y||'';if(form.y)form.lv=Math.min(+form.y[0],4);if(bot){form.mode='b';form.c[1]=bot;}if(form.c[1]===c)form.c[1]=NAMES.find(x=>x!==c);showSetup();}
-  else if(G)showPlay();else showSetup();
+  if(c){form.c[0]=c;form.y=y||'';if(form.y)form.lv=Math.min(+form.y[0],4);if(bot){form.mode='b';form.c[1]=bot;}if(form.c[1]===c)form.c[1]='';showSetup();}
+  else if(G&&fromHash())showPlay();else showSetup();
 }
 window.addEventListener('hashchange',()=>{const n=fromHash();if(n&&(!G||encode(n)!==encode(G))){if(G)past.push(JSON.stringify(G));G=n;}route();});
 route();
